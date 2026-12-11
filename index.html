@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manasi Rawas — Content Head portfolio</title>
+<meta name="claude:search" content="A cinematic, interactive personal portfolio for a content strategist and brand founder, in ink black, charcoal, crimson, oxblood and champagne. It opens with a film countdown and a spotlight portrait, then offers a red ink cursor, an ON AIR light, a swipeable interview-question deck, a horizontally scrolling brand case study, a research board with red strings, reactive photos and headlines, a timeline and a contact section.">
+<meta name="description" content="Manasi Rawas, content strategist and founder of Sazeri Studio: a content head portfolio with a 90-day content plan, podcast concepts, research method and editorial workflow, in Marathi, Hindi and English.">
+<meta property="og:title" content="Manasi Rawas — Content, Research, Stories">
+<meta property="og:description" content="Some ideas deserve more than attention. They deserve a voice.">
+<meta property="og:image" content="assets/portrait-turtleneck.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE: a confident film-noir documentary: black, white and one crimson line of emphasis.
+   IDEA: a film title sequence and a recording studio — countdown, spotlight, ON AIR light, ink.
+   PICTURE: her black-and-white portraits and reel, lit by red light leaks and a living red background.
+   COLOUR and TYPE: ink #0A0A0A, charcoal #161616, crimson #D7102B, oxblood #6E0A17, white #F7F5F2, warm grey #9A9590; Instrument Serif, Manrope, Tiro Devanagari.
+   LAYOUT: full-bleed night and white bands; a pinned horizontal story; an investigation board. */
+:root{color-scheme:dark;--bg:#0A0A0A;--bg2:#161616;--ink:#F7F5F2;--mute:#9A9590;--line:rgba(247,245,242,.13);--paper:#F7F5F2;--pink:#0A0A0A;--pmute:#55514C;--red:#D7102B;--red2:#FF3347;--gold:#C9A87C;--pred:#B00D24;--ox:#6E0A17;--serif:"Instrument Serif",Georgia,serif;--sans:Manrope,system-ui,sans-serif;--deva:"Tiro Devanagari Marathi","Noto Serif Devanagari",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+::selection{background:var(--red);color:#fff}
+.band{padding:clamp(56px,9vw,128px) max(5vw,18px);position:relative}
+.wrap{max-width:1240px;margin:0 auto}
+.h1{font:400 clamp(40px,6.4vw,92px)/1.02 var(--serif);letter-spacing:-.01em;margin:0;text-wrap:balance}
+.h2{font:400 clamp(34px,4.6vw,64px)/1.04 var(--serif);margin:0 0 18px;text-wrap:balance}
+.h3{font:400 clamp(24px,2.4vw,32px)/1.15 var(--serif);margin:0 0 10px}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:62ch;margin:0}
+.kicker{font-size:14px;color:var(--gold);font-weight:700;margin:0 0 14px}
+.deva{font-family:var(--deva)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:transparent;text-decoration:none;font-weight:600;font-size:15px;transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn:hover{border-color:var(--ink)}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.btn.solid:hover{background:var(--red2);border-color:var(--red2)}
+.btn svg{width:18px;height:18px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;border:1px solid currentColor;line-height:1.5}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+.todo{color:var(--red2)}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.hw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.hw>span{display:inline-block}
+.js .rv .hw>span{transform:translateY(108%);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in .hw>span{transform:none}
+.ch{display:inline-block;transition:color .25s,transform .3s cubic-bezier(.2,.7,.2,1)}
+.ch.hot{color:var(--red2);font-style:italic;transform:translateY(-4px) rotate(-4deg)}
+.paper .ch.hot{color:var(--red)}
+.wave{display:flex;align-items:center;gap:3px;height:34px}
+.wave i{display:block;width:3px;border-radius:2px;background:currentColor;height:30%;animation:wv 1.1s ease-in-out infinite alternate}
+@keyframes wv{to{height:100%}}
+#bgc{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
+#ink{position:fixed;inset:0;width:100vw;height:100vh;z-index:96;pointer-events:none}
+html.inked,html.inked *{cursor:none!important}
+html.inked input,html.inked textarea{cursor:text!important}
+.bgword{position:absolute;top:clamp(10px,3vw,40px);left:0;font:400 clamp(120px,22vw,340px)/1 var(--serif);font-style:italic;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(247,245,242,.11);pointer-events:none;z-index:0;will-change:transform;user-select:none}
+.band>.wrap{position:relative;z-index:1}
+.react{position:relative;overflow:hidden}
+.react img{transform-origin:50% 100%;will-change:transform}
+.react .leak{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle 170px at var(--lx,50%) var(--ly,50%),rgba(215,16,43,.6),rgba(215,16,43,0) 70%);mix-blend-mode:screen;opacity:0;transition:opacity .4s;z-index:2}
+.react:hover .leak{opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.js .rv .hw>span{transform:none}}
+</style>
+</head>
+<body>
+<canvas id="bgc" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ OPENING ============ -->
+<style>
+#intro{position:fixed;inset:0;z-index:80;background:#050505;display:none;overflow:hidden}
+.js #intro{display:grid}
+#intro.gone{opacity:0;visibility:hidden;transform:scale(1.04);transition:opacity 1.1s ease,transform 1.4s ease,visibility 0s 1.2s}
+#intro .pic{position:absolute;inset:0 0 0 auto;width:min(58vw,820px);background:url(assets/portrait-turtleneck.jpg) center 30%/cover;filter:grayscale(1) contrast(1.08);animation:drift 22s ease-in-out infinite alternate}
+#intro .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.55) 28%,rgba(5,5,5,0) 60%),linear-gradient(0deg,#050505 0%,transparent 35%)}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.1) translate(-1.5%,-1%)}}
+#intro .spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle clamp(170px,22vw,320px) at var(--x,72%) var(--y,38%),rgba(5,5,5,0) 0,rgba(5,5,5,.3) 45%,rgba(5,5,5,.86) 100%)}
+.beam{position:absolute;inset:-30% -10%;background:linear-gradient(115deg,transparent 40%,rgba(255,240,240,.09) 47%,rgba(255,240,240,.02) 53%,transparent 60%);animation:beam 14s ease-in-out infinite alternate;pointer-events:none;mix-blend-mode:screen}
+@keyframes beam{from{transform:translateX(-18%)}to{transform:translateX(18%)}}
+#intro .in-copy{position:relative;align-self:center;padding:0 max(6vw,22px);max-width:760px}
+#intro .name{font:700 14px var(--sans);letter-spacing:.32em;margin:0 0 28px;color:var(--mute)}
+#intro h1{font:400 clamp(44px,7.4vw,108px)/.98 var(--serif);margin:0}
+#intro h1 .w,#intro .fade{display:inline-block;opacity:0}
+#intro .enter.fade{display:inline-flex}
+#intro .hint.fade{display:flex}
+#intro.go h1 .w{animation:wordin 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+#intro.go .fade{animation:fadein2 1.2s ease forwards}
+#intro h1 .w{transform:translateY(40%);filter:blur(8px)}
+#intro h1 em{color:var(--red2)}
+@keyframes wordin{to{opacity:1;transform:none;filter:none}}
+@keyframes fadein2{to{opacity:1}}
+#intro .mr{display:block;font:400 clamp(18px,1.8vw,24px)/1.4 var(--deva);color:var(--gold);margin:18px 0 0}
+#intro .sup{display:block;font:500 clamp(15px,1.4vw,18px) var(--sans);margin:30px 0 10px;letter-spacing:.06em}
+#intro .intro-p{display:block;color:var(--mute);max-width:46ch;margin:0 0 34px}
+.enter{position:relative;display:inline-flex;align-items:center;gap:16px;min-height:58px;padding:0 28px 0 12px;border:1px solid rgba(247,245,242,.35);border-radius:999px;background:rgba(5,5,5,.4);font-weight:700;font-size:16px;transition:border-color .3s,background .3s}
+.enter:hover{border-color:var(--red2);background:rgba(215,16,43,.15)}
+.enter .dot{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff}
+.enter .dot::before{content:"";position:absolute;left:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--red2);animation:ping 2s ease-out infinite}
+@keyframes ping{to{transform:scale(1.7);opacity:0}}
+.hint{pointer-events:none;position:absolute;right:max(4vw,18px);bottom:24px;max-width:320px;display:flex;align-items:center;gap:14px;font-size:13px;color:var(--mute)}
+.hint .wave{height:18px;color:var(--red2);flex:none}
+.cd{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:#050505;transition:opacity .6s,visibility 0s .6s}
+.cd.done{opacity:0;visibility:hidden}
+.cd .ring{position:relative;width:min(62vw,280px);aspect-ratio:1;border-radius:50%;border:2px solid rgba(247,245,242,.5);display:grid;place-items:center}
+.cd .sweep{overflow:hidden}
+.cd .ring::before{content:"";position:absolute;inset:14px;border-radius:50%;border:1px solid rgba(247,245,242,.25)}
+.cd .x{position:absolute;inset:0}
+.cd .x::before,.cd .x::after{content:"";position:absolute;background:rgba(247,245,242,.25)}
+.cd .x::before{left:50%;top:0;bottom:0;width:1px}.cd .x::after{top:50%;left:0;right:0;height:1px}
+.cd .sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(215,16,43,.55) var(--a,0deg),transparent 0)}
+.cd b{position:relative;font:400 clamp(110px,22vw,190px)/1 var(--serif);color:var(--ink)}
+.cd small{position:absolute;top:calc(100% + 22px);left:-40px;right:-40px;text-align:center;white-space:nowrap;font-size:12px;letter-spacing:.3em;color:var(--mute)}
+.cd .skip{position:absolute;right:20px;bottom:20px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;font-size:13px;color:var(--mute)}
+@media(max-width:760px){.hint{left:max(6vw,22px);right:auto}#intro .pic{width:100%;opacity:.45}#intro .in-copy{align-self:end;padding-bottom:92px}}
+</style>
+<section id="intro" role="dialog" aria-modal="true" aria-label="Opening: Manasi Rawas">
+  <div class="pic" role="img" aria-label="Black and white portrait of Manasi Rawas, her mouth hidden behind a turtleneck"></div>
+  <div class="spot" id="spot" aria-hidden="true"></div>
+  <div class="beam" aria-hidden="true"></div>
+  <div class="in-copy">
+    <p class="name fade" style="animation-delay:.1s">MANASI RAWAS</p>
+    <h1 id="introTitle" aria-label="Some ideas deserve more than attention. They deserve a voice.">Some ideas deserve more than attention. They deserve a <em>voice.</em></h1>
+    <span class="mr fade deva" style="animation-delay:1.9s">काही कल्पनांना फक्त लक्ष नाही, तर आवाज हवा असतो.</span>
+    <span class="sup fade" style="animation-delay:2.2s">Content. Research. Stories. People.</span>
+    <span class="intro-p fade" style="animation-delay:2.5s">I build ideas into stories, stories into experiences, and experiences into meaningful connections.</span>
+    <button class="enter fade" id="enterBtn" style="animation-delay:2.8s"><span class="dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>Enter the experience</button>
+  </div>
+  <div class="hint fade" style="animation-delay:3.2s" aria-hidden="true"><span class="wave" id="introWave"></span>Move your cursor to light the frame. Press Enter to begin.</div>
+  <div class="cd" id="cd" aria-hidden="true"><div class="ring"><div class="sweep" id="sweep"></div><div class="x"></div><b id="cdNum">3</b><small>MANASI RAWAS PRESENTS</small></div><button class="skip" id="cdSkip" tabindex="-1">Skip</button></div>
+</section>
+<canvas id="ink" aria-hidden="true"></canvas>
+
+<!-- ============ NAV ============ -->
+<style>
+.prog{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--red);z-index:70}
+nav.top{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(4vw,16px);transition:background .4s,backdrop-filter .4s}
+nav.top.solid{background:rgba(10,10,10,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lhs{display:flex;align-items:center;gap:16px}
+.logo{font:400 24px var(--serif);text-decoration:none;white-space:nowrap}
+.logo b{color:var(--red2);font-weight:400}
+.onair{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border-radius:6px;border:1.5px solid rgba(247,245,242,.25);background:none;color:var(--mute);font:700 12px var(--sans);letter-spacing:.14em;text-decoration:none;transition:all .4s}
+.onair i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.5}
+.onair.lit{color:#fff;background:var(--red);border-color:var(--red2);box-shadow:0 0 18px rgba(215,16,43,.8),0 0 42px rgba(215,16,43,.45)}
+.onair.lit i{opacity:1;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.links{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.links a{font-size:14px;text-decoration:none;padding:10px 12px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s}
+.links a:hover,.links a.on{color:var(--ink);background:rgba(247,245,242,.08)}
+.menu{display:none;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:50%;background:none}
+@media(max-width:1080px){.menu{display:grid;place-items:center}.links{position:fixed;inset:64px 12px auto;flex-direction:column;background:#121212;border:1px solid var(--line);border-radius:18px;padding:10px;display:none}.links.open{display:flex}.links a{font-size:17px;padding:12px 14px}}
+@media(max-width:380px){.onair span{display:none}}
+</style>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<nav class="top" id="nav" aria-label="Main">
+  <div class="lhs"><a class="logo" href="#hero">Manasi <b>Rawas</b></a><a class="onair" id="onair" href="#lab" aria-label="On air: go to the Podcast Lab"><i></i><span>ON AIR</span></a></div>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="links" id="links">
+    <a href="#plan">90-day plan</a><a href="#journey">Experience</a><a href="#sazeri">Sazeri Studio</a><a href="#lab">Podcast Lab</a><a href="#research">Research</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<style>
+#hero{min-height:100svh;display:grid;align-items:center;padding-top:110px;overflow:hidden}
+#hero .glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(560px circle at var(--x,70%) var(--y,40%),rgba(215,16,43,.16),transparent 62%)}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
+.hero-g .h1:focus{outline:none}
+.hero-g .h1 .red{color:var(--red2);font-style:italic}
+.pos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:26px 0 34px;font-size:15px;color:var(--mute)}
+.pos span{display:flex;align-items:center;gap:18px}.pos span+span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.collage{position:relative;aspect-ratio:4/5;max-height:78svh;justify-self:end;width:100%}
+.collage .main{position:absolute;inset:0 0 0 12%;border-radius:4px;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.collage .main img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.flip{position:absolute;left:0;bottom:8%;width:36%;aspect-ratio:3/4;perspective:900px;z-index:3;transition:transform .7s cubic-bezier(.2,.7,.2,1);border:0;padding:0;background:none}
+.flip .fi{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.flip:hover .fi,.flip.on .fi{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:6px solid var(--bg);border-radius:4px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.flip .face img{width:100%;height:100%;object-fit:cover}
+.flip .back{transform:rotateY(180deg)}
+.flip .face span{position:absolute;left:8px;bottom:8px;font-size:11px;font-weight:700;background:rgba(10,10,10,.75);padding:4px 8px;border-radius:999px}
+.collage .cap{position:absolute;right:-6px;top:6%;writing-mode:vertical-rl;font-size:13px;letter-spacing:.2em;color:var(--mute)}
+@media(max-width:860px){.hero-g{grid-template-columns:1fr}.collage{max-width:520px;justify-self:center}}
+</style>
+<header id="hero" class="band">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap hero-g">
+    <div class="rv">
+      <p class="kicker">Content Head portfolio · Content strategy · Editorial planning · Research</p>
+      <h1 class="h1 split">I don't just consume stories. I find them, research them, shape them and <span class="red">bring them to life.</span></h1>
+      <div class="pos" aria-label="Professional positioning"><span>Content Strategy</span><span>Research</span><span>Storytelling</span><span>Brand Building</span><span>Creative Execution</span></div>
+      <div class="cta">
+        <a class="btn solid mag" href="#plan">My plan for Amuk Tamuk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn mag cvl" href="assets/Manasi_Rawas_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+        <button class="btn mag" id="watchBtn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Watch my reel</button>
+      </div>
+    </div>
+    <div class="collage rv">
+      <div class="main react"><img src="assets/portrait-double.jpg" alt="Black and white multiple-exposure portrait of Manasi Rawas in a dark coat, with two profile views behind her" fetchpriority="high"><span class="leak"></span></div>
+      <button class="flip" id="flipCard" aria-label="Flip the portrait card"><span class="fi"><span class="face"><img src="assets/portrait-warm.jpg" alt="Portrait of Manasi Rawas in warm light"><span>Hover to flip</span></span><span class="face back"><img src="assets/portrait-lowangle.jpg" alt="High-contrast low-angle portrait of Manasi Rawas"><span>Another side</span></span></span></button>
+      <span class="cap" aria-hidden="true">PUNE · MARATHI · HINDI · ENGLISH</span>
+    </div>
+  </div>
+</header>
+<style>
+.glance{position:relative;z-index:1;border-top:1px solid var(--line);background:rgba(10,10,10,.78);padding:24px max(5vw,18px)}
+.gl-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:18px 28px;align-items:center}
+.gl{display:grid;gap:4px;padding-left:16px;border-left:2px solid var(--red)}
+.gl b{font:400 clamp(28px,2.5vw,40px)/1 var(--serif);white-space:nowrap;color:var(--gold)}
+.gl>span{font-size:13px;color:var(--mute);line-height:1.45}
+.gl b span{font:inherit;color:inherit}
+.gl-cta{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:1100px){.gl-g{grid-template-columns:repeat(2,minmax(0,1fr))}.gl-cta{grid-column:1/-1}}
+@media(max-width:420px){.gl-g{grid-template-columns:1fr}}
+</style>
+<section class="glance" aria-label="At a glance"><div class="wrap gl-g">
+  <div class="gl"><b><span data-n="4">4</span>+ years</b><span>Business and data analysis: research, insight and stakeholder alignment</span></div>
+  <div class="gl"><b>Founder</b><span>Sazeri Studio: a brand and a serialised content series, built from scratch</span></div>
+  <div class="gl"><b><span data-n="15">15</span>+</b><span>Dashboards shipped and adopted. I measure what content actually does</span></div>
+  <div class="gl"><b><span data-n="3">3</span> languages</b><span>Marathi, Hindi and English, on and off the mic</span></div>
+  <div class="gl-cta"><a class="btn solid" href="#plan">See the 90-day plan</a><a class="btn cvl" href="assets/Manasi_Rawas_Resume.pdf" target="_blank" rel="noopener">Resume</a></div>
+</div></section>
+<style>
+.marq{overflow:hidden;border-block:1px solid var(--line);padding:20px 0;background:rgba(10,10,10,.55);position:relative}
+.marq div{display:flex;width:max-content;animation:marq 40s linear infinite}
+.marq.rev div{animation-direction:reverse}
+.marq:hover div{animation-play-state:paused}
+.marq span{font:400 clamp(28px,4vw,54px)/1.2 var(--serif);white-space:nowrap;display:flex;align-items:center}
+.marq span.deva{font-family:var(--deva);color:var(--gold)}
+.marq b{color:var(--red);font-weight:400;padding:0 .7em}
+@keyframes marq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-hidden="true"><div><span>Content</span><b>•</b><span>Research</span><b>•</b><span class="deva">कथा</span><b>•</b><span>Stories</span><b>•</b><span>People</span><b>•</b><span class="deva">आवाज</span><b>•</b><span>Conversations</span><b>•</b><span>Content</span><b>•</b><span>Research</span><b>•</b><span class="deva">कथा</span><b>•</b><span>Stories</span><b>•</b><span>People</span><b>•</b><span class="deva">आवाज</span><b>•</b><span>Conversations</span><b>•</b></div></div>
+
+<!-- ============ PLAN ============ -->
+<style>
+#plan{background:var(--paper);color:var(--pink);overflow:hidden}
+#plan .kicker{color:var(--pred)}
+#plan .lede,#plan .note{color:var(--pmute)}
+.pl-head{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 60px;align-items:end}
+.pl-h{font:400 clamp(26px,2.6vw,36px)/1.1 var(--serif);margin:64px 0 18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.pl-h small{font:700 13px var(--sans);color:var(--red)}
+.pl-h em{font:500 13px var(--sans);font-style:normal;color:var(--pmute)}
+.shows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.show{perspective:900px;border:0;padding:0;background:none;text-align:left;color:inherit;height:240px}
+.show .si{position:relative;display:block;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.show:hover .si,.show.on .si{transform:rotateY(180deg)}
+.show .sf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.show .front{background:var(--pink);color:var(--paper)}
+.show .back{background:var(--red);color:#fff;transform:rotateY(180deg)}
+.show b{font:400 26px/1.1 var(--serif)}
+.show small{font-size:12px;font-weight:700;opacity:.75}
+.show p{margin:0;font-size:14px;line-height:1.5}
+.show .h2x{margin-top:auto;font-size:12px;font-weight:700;opacity:.75}
+.phase-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid rgba(10,10,10,.15);position:relative}
+.phase-nav button{min-height:76px;text-align:left;padding:12px 16px;border:0;background:none;color:var(--pmute);font-weight:700;font-size:13px}
+.phase-nav button b{display:block;font:400 clamp(20px,2vw,27px)/1.15 var(--serif);color:var(--pink)}
+.phase-nav button[aria-selected=true]{color:var(--red)}
+.phase-bar{position:absolute;left:0;bottom:-2px;height:3px;width:33.334%;background:var(--red);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.phase{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;padding:22px 0 0;animation:chin .5s ease}
+.phase ol{margin:0;padding:0;list-style:none;display:grid;counter-reset:ph}
+.phase li{counter-increment:ph;display:grid;grid-template-columns:38px 1fr;gap:12px;padding:13px 0;border-top:1px solid rgba(10,10,10,.12);align-items:start}
+.phase li:first-child{border-top:0}
+.phase li::before{content:counter(ph);width:28px;height:28px;border-radius:50%;background:var(--pink);color:var(--paper);display:grid;place-items:center;font-size:13px;font-weight:700}
+.deliv{background:var(--pink);color:var(--paper);border-radius:12px;padding:24px;align-self:start}
+.deliv small{color:var(--red2);font-weight:700;font-size:12px}
+.deliv p{font:400 24px/1.2 var(--serif);margin:8px 0 0}
+.cal-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;margin-bottom:14px}
+.pchips{display:flex;flex-wrap:wrap;gap:6px}
+.pchips button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(10,10,10,.22);background:none;font-size:13px;font-weight:700;color:var(--pink)}
+.pchips button[aria-pressed=true]{background:var(--pink);color:var(--paper);border-color:var(--pink)}
+.cal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.wk{display:grid;gap:8px;align-content:start}
+.wk>span{font-size:12px;font-weight:700;color:var(--pmute)}
+.ci{text-align:left;border-radius:10px;padding:12px 14px;border:1px solid rgba(10,10,10,.12);background:#fff;color:var(--pink);font-size:14px;line-height:1.4;transition:transform .3s,opacity .3s,box-shadow .3s}
+.ci small{display:block;font-size:11px;font-weight:700;margin-bottom:3px}
+.ci.long{background:var(--pink);color:var(--paper)}.ci.long small{color:var(--red2)}
+.ci.clip small{color:var(--red)}.ci.comm small{color:var(--pmute)}
+.ci.dim{opacity:.22}.ci.sel{box-shadow:0 0 0 2px var(--red)}
+.ci:hover{transform:translateY(-3px)}
+.cal-detail{margin-top:14px;border-radius:12px;background:#fff;border:1px solid rgba(10,10,10,.12);padding:18px 20px;min-height:96px}
+.cal-detail h4{font:400 24px/1.15 var(--serif);margin:0 0 6px}
+.cal-detail p{margin:0;color:var(--pmute);font-size:15px}
+.cal-detail b{color:var(--red)}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:rgba(10,10,10,.12);border:1px solid rgba(10,10,10,.12);border-radius:12px;overflow:hidden}
+.week div{background:var(--paper);padding:18px;transition:background .3s}
+.week div:hover{background:#fff}
+.week b{display:block;color:var(--red);font-size:13px}
+.week strong{display:block;font:400 22px/1.15 var(--serif);margin:4px 0 6px}
+.week p{margin:0;font-size:14px;color:var(--pmute)}
+.meas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.meas details{border:1px solid rgba(10,10,10,.12);border-radius:10px;background:#fff}
+.meas summary{list-style:none;cursor:pointer;padding:16px;display:flex;justify-content:space-between;gap:10px;font-weight:700;min-height:58px;align-items:center}
+.meas summary::-webkit-details-marker{display:none}
+.meas summary i{font-style:normal;color:var(--red);font-size:20px;transition:transform .3s}
+.meas details[open] summary i{transform:rotate(45deg)}
+.meas p{margin:0;padding:0 16px 16px;color:var(--pmute);font-size:14px}
+.pl-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:48px;padding-top:28px;border-top:1px solid rgba(10,10,10,.15)}
+.pl-cta p{margin:0 auto 0 0;font:400 clamp(22px,2.2vw,30px)/1.2 var(--serif)}
+@media(max-width:960px){.pl-head,.phase{grid-template-columns:1fr}.shows,.cal{grid-template-columns:repeat(2,minmax(0,1fr))}.week{grid-template-columns:1fr}.meas{grid-template-columns:1fr}}
+@media(max-width:560px){.shows,.cal{grid-template-columns:1fr}.phase-nav button{padding:10px 8px}.phase-nav button b{font-size:18px}}
+</style>
+<section id="plan" class="band paper" aria-labelledby="planT">
+  <div class="pfx" aria-hidden="true"><i class="pb"></i><i class="pb b2"></i><span class="pwm deva">योजना</span></div>
+  <div class="wrap">
+    <div class="pl-head rv">
+      <div><p class="kicker">If I led content at Amuk Tamuk</p><h2 class="h2 split" id="planT">A 90-day plan, written before the interview.</h2></div>
+      <div><p class="lede">Built from listening to the network's public shows. It's a starting point to refine with the founders and the team, not a finished strategy, and it changes the moment I see the real numbers.</p><p class="note"><span class="tag" style="color:var(--red)">Proposal</span>&nbsp; Based on public show listings only.</p></div>
+    </div>
+
+    <h3 class="pl-h rv">The network today <em>Hover or tap a show to see what I'd explore</em></h3>
+    <div class="shows rv" id="shows"></div>
+
+    <h3 class="pl-h rv"><small>DAYS 1–90</small>The first 90 days</h3>
+    <div class="rv">
+      <div class="phase-nav" role="tablist" id="phaseNav" aria-label="Plan phases"><i class="phase-bar" id="phaseBar"></i></div>
+      <div id="phaseOut" role="tabpanel" aria-live="polite"></div>
+    </div>
+
+    <h3 class="pl-h rv"><small>SAMPLE</small>One month on the calendar <em>Topics are illustrative</em></h3>
+    <div class="rv">
+      <div class="cal-top"><div class="pchips" id="calF" role="group" aria-label="Filter by format"></div><span class="note" style="margin:0">Every long episode becomes clips and a community post.</span></div>
+      <div class="cal" id="cal"></div>
+      <div class="cal-detail" id="calOut" aria-live="polite"><h4>Choose any item on the calendar</h4><p>See the idea behind it and why it's there.</p></div>
+    </div>
+
+    <h3 class="pl-h rv"><small>RHYTHM</small>How the content desk would run each week</h3>
+    <div class="week rv">
+      <div><b>Monday</b><strong>Pitch meeting</strong><p>Choose topics and guests across shows, with a one-line reason for each.</p></div>
+      <div><b>Tuesday</b><strong>Research briefs</strong><p>A one-page brief and question card for every guest.</p></div>
+      <div><b>Wednesday–Thursday</b><strong>Recordings</strong><p>Hosts get prepared questions; I flag clip moments live.</p></div>
+      <div><b>Friday</b><strong>Edit review</strong><p>Quality checklist: facts, flow, titles, thumbnails, clips.</p></div>
+      <div><b>Monthly</b><strong>Numbers review</strong><p>What to keep, change or stop, decided together.</p></div>
+    </div>
+
+    <h3 class="pl-h rv"><small>MEASURE</small>What I'd track, and why</h3>
+    <div class="meas rv">
+      <details><summary>Watch time and retention<i aria-hidden="true">+</i></summary><p>Where long episodes lose people tells us what to cut, move or open with.</p></details>
+      <details><summary>Clips that lead to full episodes<i aria-hidden="true">+</i></summary><p>Short-form is only worth it if it brings listeners back to the shows.</p></details>
+      <details><summary>Returning listeners<i aria-hidden="true">+</i></summary><p>Loyalty matters more than one viral episode for a network built on trust.</p></details>
+      <details><summary>Comments and listener questions<i aria-hidden="true">+</i></summary><p>The best source of next month's topics is the audience itself.</p></details>
+      <details><summary>Guest and topic pipeline<i aria-hidden="true">+</i></summary><p>Always four weeks of confirmed guests ahead, so no show runs dry.</p></details>
+      <details><summary>Publishing consistency<i aria-hidden="true">+</i></summary><p>Every show on a schedule listeners can rely on, tracked weekly.</p></details>
+    </div>
+
+    <div class="pl-cta rv"><p>I'd like to walk you through this plan.</p><a class="btn solid mag" href="mailto:manasirawas26@gmail.com?subject=Your%2090-day%20plan%20for%20Amuk%20Tamuk">Discuss the plan</a><a class="btn dark mag" href="#lab">See the show concepts</a></div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<style>
+#journey{background:rgba(22,22,22,.35);overflow:hidden}
+.j-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:end;margin-bottom:34px}
+.j-ctrl{display:flex;gap:8px}
+.j-ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center}
+.j-ctrl button:hover{border-color:var(--red)}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 20px;scrollbar-width:thin}
+.jc{flex:0 0 min(420px,86%);scroll-snap-align:start;border:1px solid var(--line);border-radius:12px;padding:26px;background:rgba(10,10,10,.8);display:flex;flex-direction:column;gap:12px;position:relative;transition:border-color .3s,transform .4s}
+.jc:hover{border-color:var(--red);transform:translateY(-4px)}
+.jc.lead{border-color:rgba(215,16,43,.6)}
+.jc .when{font-size:13px;font-weight:700;color:var(--red2);white-space:nowrap}
+.jc h3{font:400 30px/1.05 var(--serif);margin:0}
+.jc .org{color:var(--mute);font-size:15px;margin-top:-6px}
+.jc ul{margin:0;padding-left:18px;font-size:15px;color:#d9d4cf}
+.jc li{margin:5px 0}
+.jc .link{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
+.jc .link b{color:var(--red2);font-weight:700}
+.thread{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:30px;font-size:14px;color:var(--mute)}
+.thread span{padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.thread i{font-style:normal;color:var(--red2)}
+</style>
+<section id="journey" data-word="Experience" class="band" aria-labelledby="jT">
+  <div class="wrap">
+    <div class="j-head rv">
+      <div><p class="kicker">Experience</p><h2 class="h2 split" id="jT">The analyst who learned to tell the story behind the numbers.</h2><p class="lede">Business problems, research, insight, communication. The same muscles that build brands and content.</p></div>
+      <div class="j-ctrl"><button id="jPrev" aria-label="Previous role"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button id="jNext" aria-label="Next role"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    </div>
+    <div class="track rv" id="track" tabindex="0" aria-label="Career timeline, newest first. Use arrow keys to move."></div>
+    <div class="thread rv" aria-label="How the experience connects"><span>Understand the problem</span><i>→</i><span>Research</span><i>→</i><span>Find the insight</span><i>→</i><span>Communicate it</span><i>→</i><span>Build the brand</span><i>→</i><span>Develop content</span><i>→</i><span>Coordinate execution</span></div>
+  </div>
+</section>
+
+<!-- ============ SAZERI ============ -->
+<style>
+#sazeri{background:var(--paper);color:var(--pink);overflow:clip;padding-bottom:0}
+#sazeri .kicker{color:var(--pred)}
+#sazeri .lede,#sazeri .note{color:var(--pmute)}
+.pfx{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.pfx::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(10,10,10,.22) 1.2px,transparent 1.6px);background-size:22px 22px;-webkit-mask-image:radial-gradient(circle 380px at var(--px,75%) var(--py,25%),#000,transparent 75%);mask-image:radial-gradient(circle 380px at var(--px,75%) var(--py,25%),#000,transparent 75%)}
+.pb{position:absolute;width:52vw;height:52vw;max-width:760px;max-height:760px;left:var(--bx,80%);top:var(--by,18%);translate:-50% -50%;background:radial-gradient(circle at 35% 35%,rgba(215,16,43,.32),rgba(215,16,43,0) 66%);filter:blur(24px);border-radius:43% 57% 61% 39%/45% 38% 62% 55%;animation:morph 14s ease-in-out infinite alternate;transition:left 1.6s cubic-bezier(.2,.7,.2,1),top 1.6s cubic-bezier(.2,.7,.2,1)}
+.pb.b2{left:8%;top:70%;background:radial-gradient(circle,rgba(110,10,23,.22),transparent 66%);animation-duration:19s;transition:none}
+@keyframes morph{50%{border-radius:58% 42% 38% 62%/52% 60% 40% 48%;transform:rotate(28deg) scale(1.12)}}
+.pwm{position:absolute;right:-3vw;top:30%;font:400 clamp(200px,32vw,520px)/1 var(--deva);color:rgba(10,10,10,.04);white-space:nowrap;will-change:transform}
+.sz-word{font:400 clamp(64px,15vw,230px)/.85 var(--serif);margin:0;letter-spacing:-.02em;white-space:nowrap}
+.sz-word .it{font-style:italic;color:var(--red)}
+.sz-top{display:grid;grid-template-columns:1.3fr 1fr;gap:28px 60px;align-items:end;margin:30px 0 40px}
+.sz-lines{display:grid;gap:14px;border-left:2px solid var(--red);padding-left:22px}
+.sz-lines p{margin:0;font:400 clamp(22px,2.2vw,30px)/1.2 var(--serif)}
+.sz-lines .deva{font-family:var(--deva)}
+.sz-lines small{display:block;font:500 13px var(--sans);color:var(--pmute);margin-top:2px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;color:var(--pmute);margin-top:18px}
+.meta b{color:var(--pink)}
+.hs{position:relative;z-index:1;margin:0 calc(-1*max(5vw,18px))}
+.hs-sticky{padding:0 max(5vw,18px) clamp(56px,9vw,128px)}
+.hs-bar{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid rgba(10,10,10,.16);margin:0 auto 26px;max-width:1240px;scrollbar-width:none;position:relative}
+.hs-bar button{flex:none;min-height:52px;padding:10px 16px;border:0;background:none;color:var(--pmute);font-weight:700;font-size:15px;transition:color .3s}
+.hs-bar button span{color:var(--red);margin-right:8px}
+.hs-bar button.on{color:var(--pink)}
+.hs-fill{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--red);transform-origin:0;transform:scaleX(0)}
+.hs-track{display:flex;flex-direction:column;gap:0;max-width:1240px;margin:0 auto}
+.panel{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,72px);align-items:center;padding:34px 0;border-top:1px solid rgba(10,10,10,.12)}
+.panel .num{font:400 clamp(70px,9vw,140px)/.8 var(--serif);color:transparent;-webkit-text-stroke:1px var(--red);display:block;margin-bottom:10px}
+.panel .h3{font-size:clamp(30px,3.4vw,46px);margin-bottom:16px}
+.panel p{margin:0 0 14px;max-width:58ch}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.panel li{padding:14px 16px;background:rgba(10,10,10,.035);border-radius:6px;border:1px solid rgba(10,10,10,.08)}
+.panel li b{display:block;font-size:13px;color:var(--pred)}
+.hs.pin{height:calc(6*90vh)}
+.hs.pin .hs-sticky{position:sticky;top:0;height:100vh;padding:80px 0 30px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.hs.pin .hs-bar{width:calc(100% - 2*max(5vw,18px))}
+.hs.pin .hs-track{flex-direction:row;width:600%;max-width:none;will-change:transform}
+.hs.pin .panel{width:calc(100%/6);padding:0 max(5vw,18px);border:0;flex:none;align-content:center}
+.hs.pin .panel>*{max-width:600px}
+.typecard{aspect-ratio:4/5;max-height:62vh;background:var(--pink);color:var(--paper);border-radius:6px;display:grid;place-content:center;text-align:center;padding:30px;position:relative;overflow:hidden}
+.typecard p{font:400 clamp(30px,3.6vw,54px)/1.1 var(--deva);margin:0}
+.typecard small{display:block;font:500 13px var(--sans);opacity:.6;margin-top:16px}
+.typecard::before{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 45%,rgba(215,16,43,.25) 50%,transparent 55%);animation:beam 9s ease-in-out infinite alternate}
+.flow{display:grid;counter-reset:f}
+.flow div{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:12px 0;border-top:1px solid rgba(10,10,10,.15);align-items:center}
+.flow div::before{counter-increment:f;content:counter(f);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;font-weight:700;font-size:14px}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.slot{aspect-ratio:9/16;max-height:46vh;border:1px dashed rgba(10,10,10,.35);border-radius:6px;display:grid;place-items:center;text-align:center;font-size:13px;color:var(--pmute);padding:10px}
+.slot b{display:block;font:400 22px var(--serif);color:var(--pink)}
+.btn.dark{border-color:rgba(10,10,10,.3);color:var(--pink)}
+.btn.dark:hover{border-color:var(--pink)}
+@media(max-width:860px){.sz-top,.panel{grid-template-columns:1fr}}
+</style>
+<section id="sazeri" class="band paper" aria-labelledby="szT">
+  <div class="pfx" aria-hidden="true"><i class="pb"></i><i class="pb b2"></i><span class="pwm deva">साज</span></div>
+  <div class="wrap">
+    <p class="kicker rv">Flagship project · Founder &amp; Creative Content Lead · August 2026 – present</p>
+    <h2 class="sz-word rv" id="szT">Sazeri <span class="it">Studio</span></h2>
+    <div class="sz-top">
+      <div class="rv">
+        <p class="lede" style="font-size:clamp(18px,1.7vw,22px)">An independent fashion, brand and creative venture I conceived, named and built from scratch: a family clothing label with a bilingual, story-first voice.</p>
+        <div class="meta"><span><b>Role</b> Founder &amp; Creative Content Lead</span><span><b>Launched</b> August 2026</span><span><b>Channel</b> <a href="https://www.instagram.com/sazeristudio/" target="_blank" rel="noopener">@sazeristudio</a></span></div>
+      </div>
+      <div class="sz-lines rv">
+        <p>Made for every story, every style, every age.</p>
+        <p class="deva">साज हा तुझा.<small>“This adornment is yours.”</small></p>
+        <p class="deva">मनापासून. तुमच्यासाठी.<small>“From the heart. For you.”</small></p>
+      </div>
+    </div>
+  </div>
+  <div class="hs" id="hs">
+    <div class="hs-sticky">
+      <div class="hs-bar" id="hsBar" aria-label="Case study chapters"><button data-i="0"><span>01</span>The idea</button><button data-i="1"><span>02</span>The brand</button><button data-i="2"><span>03</span>The story</button><button data-i="3"><span>04</span>The content</button><button data-i="4"><span>05</span>The strategy</button><button data-i="5"><span>06</span>The execution</button><i class="hs-fill" id="hsFill"></i></div>
+      <div class="hs-track" id="hsTrack">
+        <article class="panel" aria-label="01 The idea">
+          <div><span class="num" aria-hidden="true">01</span><h3 class="h3">One label for the whole family's stories</h3>
+          <p>Sazeri Studio is my own business idea. I started from a simple belief: clothes should fit the stories people bring to them, whether that's an ordinary weekday or a festival, and whatever their age.</p>
+          <p>That belief became the brand's promise, <em>made for every story, every style, every age</em>, and shaped every decision after it.</p>
+          <p class="note"><span class="todo">To add:</span> the moment that first sparked the idea, in my own words.</p></div>
+          <div class="typecard"><div><p>साज हा तुझा.</p><small>The brand's first promise</small></div></div>
+        </article>
+        <article class="panel" aria-label="02 The brand">
+          <div><span class="num" aria-hidden="true">02</span><h3 class="h3">Identity, positioning, direction</h3><p>I defined what Sazeri is, who it is for and how it should look and sound.</p></div>
+          <ul><li><b>Positioning</b>A family clothing range spanning everyday to festive wear.</li><li><b>Product focus</b>Printed and customised pieces, with kurtis at the centre.</li><li><b>Identity</b>“SAZERI STUDIO by Manasi Rawas”: a founder-led name with a personal signature.</li><li><b>Creative direction</b>Warm, personal and culturally rooted, carried through in English and Marathi.</li></ul>
+        </article>
+        <article class="panel" aria-label="03 The story">
+          <div><span class="num" aria-hidden="true">03</span><h3 class="h3">A voice that speaks like family</h3><p>The brand talks the way a person would, not a catalogue. English carries the promise to everyone; Marathi carries the intimacy.</p><p><span class="deva">साज हा तुझा</span> hands the outfit to the wearer: it's yours. <span class="deva">मनापासून. तुमच्यासाठी.</span> says where it comes from: from the heart, for you.</p></div>
+          <ul><li><b>Promise</b>Made for every story, every style, every age.</li><li><b>Ownership line</b><span class="deva">साज हा तुझा.</span></li><li><b>Sign-off</b><span class="deva">मनापासून. तुमच्यासाठी.</span></li></ul>
+        </article>
+        <article class="panel" aria-label="04 The content">
+          <div><span class="num" aria-hidden="true">04</span><h3 class="h3">Sazeri Diaries: a story told in episodes</h3><p>Rather than one-off posts, I'm building an eight-part reel series, <em>Din X of 8</em>, where each episode ends on an open loop that pulls the viewer into the next.</p><p>Each 20-second reel is scripted as two sequential 10-second AI video prompts, written for emotional honesty and precise visuals. I ideate, script and produce them myself.</p><p><a class="btn dark" href="https://www.instagram.com/sazeristudio/" target="_blank" rel="noopener">See it on Instagram ↗</a></p></div>
+          <div><div class="slots"><div class="slot"><span><b>Din 1</b>Episode reel<br><span class="todo">to add</span></span></div><div class="slot"><span><b>Din 2</b>Episode reel<br><span class="todo">to add</span></span></div><div class="slot"><span><b>Brand</b>Product photo<br><span class="todo">to add</span></span></div></div><p class="note">Held for real Sazeri posts and product photography.</p></div>
+        </article>
+        <article class="panel" aria-label="05 The strategy">
+          <div><span class="num" aria-hidden="true">05</span><h3 class="h3">How I approached the audience</h3><p>I explored who the brand serves, what they look for and where Sazeri could stand apart. These are the choices that came out of it.</p></div>
+          <ul><li><b>Who</b>Families who want one trusted label for everyday and festive dressing, across generations.</li><li><b>Difference</b>Printed and customised pieces instead of generic stock, and a founder's personal voice.</li><li><b>Language</b>Bilingual communication so the brand feels local and familiar.</li><li><b>Content</b>Serialised storytelling that builds a returning audience rather than chasing single posts.</li></ul>
+        </article>
+        <article class="panel" aria-label="06 The execution">
+          <div><span class="num" aria-hidden="true">06</span><h3 class="h3">Owned end to end</h3><p>As founder I carried the work from the first idea to what an audience sees, without a team to hand stages to.</p><p class="note">This case study shows process and thinking. It carries no sales, follower or revenue figures.</p></div>
+          <div class="flow"><div><span><b>Concept</b> — the business idea and its promise</span></div><div><span><b>Identity</b> — name, positioning, visual and verbal direction</span></div><div><span><b>Range</b> — everyday to festive, printed and customised</span></div><div><span><b>Content</b> — series concept, scripts, AI-assisted video</span></div><div><span><b>Publishing</b> — Instagram presence and brand communication</span></div></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PODCAST LAB ============ -->
+<style>
+#lab{background:linear-gradient(180deg,rgba(22,22,22,.55),rgba(22,22,22,.2));overflow:hidden}
+.lab-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end;margin-bottom:40px}
+.lab-head .wave{height:60px;color:var(--red2);gap:4px}
+.lab-head .wave i{width:4px}
+.ctabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:30px}
+.ctabs button{text-align:left;padding:18px 20px;border-radius:10px;border:1px solid var(--line);background:rgba(10,10,10,.4);min-height:110px;transition:border-color .3s,background .3s}
+.ctabs button small{color:var(--red2);font-weight:700;font-size:13px}
+.ctabs button span{display:block;font:400 clamp(22px,2.2vw,30px)/1.1 var(--serif);margin-top:4px}
+.ctabs button[aria-selected=true]{border-color:var(--red);background:rgba(215,16,43,.1)}
+@keyframes chin{from{opacity:0;transform:translateX(24px)}}
+.concept{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);animation:chin .6s ease}
+.concept .open{font:400 clamp(22px,2vw,28px)/1.3 var(--serif);font-style:italic;border-left:2px solid var(--red);padding-left:18px;margin:0 0 22px}
+.concept h4{font-size:13px;font-weight:700;color:var(--red2);margin:22px 0 8px}
+.concept p{margin:0;color:#d9d4cf}
+.concept ul{margin:0;padding-left:18px;color:#d9d4cf}
+.concept li{margin:4px 0}
+.seg{display:flex;height:46px;border-radius:6px;overflow:hidden;margin-top:6px}
+.seg span{display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;border-right:2px solid #111;white-space:nowrap;overflow:hidden}
+.seglist{margin-top:10px;display:grid;gap:4px;font-size:14px;color:#d9d4cf}
+.seglist b{color:var(--ink)}
+.qs{counter-reset:q;list-style:none;padding:0!important}
+.qs li{counter-increment:q;display:grid;grid-template-columns:30px 1fr;gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.qs li::before{content:counter(q);color:var(--red2);font:400 22px var(--serif)}
+.lab-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+.deck{display:grid;grid-template-columns:.85fr 1fr .85fr;gap:clamp(20px,3vw,44px);align-items:center;margin-top:72px;padding-top:52px;border-top:1px solid var(--line)}
+.dk-ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.dk-ctrl button{min-height:48px}
+.stack{position:relative;height:clamp(300px,34vw,380px);touch-action:pan-y;outline-offset:8px}
+.qc{position:absolute;inset:0;border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;background:#1a1a1a;border:1px solid var(--line);box-shadow:0 26px 60px rgba(0,0,0,.55);transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .45s;user-select:none}
+.qc.top{background:var(--paper);color:var(--pink);cursor:grab;z-index:3}
+.qc.top.drag{transition:none;cursor:grabbing}
+.qc.n1{transform:translateY(16px) scale(.95) rotate(-3deg);z-index:2}
+.qc.n2{transform:translateY(32px) scale(.9) rotate(3deg);z-index:1;opacity:.7}
+.qc small{font-size:12px;font-weight:700;color:var(--pred)}
+.qc p{font:400 clamp(24px,2.4vw,32px)/1.2 var(--serif);margin:0}
+.qc .foot{display:flex;justify-content:space-between;font-size:12px;color:var(--pmute);font-weight:700}
+.qc .lbl{position:absolute;top:22px;padding:6px 12px;border:2px solid;border-radius:6px;font:700 14px var(--sans);letter-spacing:.12em;opacity:0}
+.qc .lbl.save{right:22px;color:var(--red);transform:rotate(8deg)}
+.qc .lbl.skip{left:22px;color:var(--pmute);transform:rotate(-8deg)}
+.ep{border:1px solid var(--line);border-radius:14px;padding:20px;background:rgba(10,10,10,.55)}
+.ep h4{font:400 26px var(--serif);margin:0 0 4px}
+.ep ol{list-style:none;margin:12px 0;padding:0;display:grid;gap:6px;max-height:240px;overflow:auto}
+.ep li{display:grid;grid-template-columns:1fr 36px;gap:8px;align-items:start;font-size:14px;padding:8px 10px;border-radius:8px;background:rgba(247,245,242,.05);animation:chin .4s ease}
+.ep li button{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:none;font-size:16px;line-height:1}
+.ep .empty{color:var(--mute);font-size:14px;margin:12px 0}
+.ep .time{display:flex;justify-content:space-between;font-size:14px;border-top:1px solid var(--line);padding-top:10px}
+.ep .time b{color:var(--red2)}
+@media(max-width:960px){.ctabs{grid-template-columns:1fr}.ctabs button{min-height:0}.concept,.deck{grid-template-columns:1fr}}
+</style>
+<section id="lab" data-word="On air" class="band" aria-labelledby="lT">
+  <div class="wrap">
+    <div class="lab-head rv">
+      <div><p class="kicker">The podcast lab</p><h2 class="h2 split" id="lT">Conversations are everywhere. The art is knowing which questions to ask.</h2><p class="lede">Three original show concepts, developed the way I'd bring them to an editorial meeting, and designed to sit alongside the network's current shows. Proposed formats, not published podcasts.</p></div>
+      <span class="wave" data-bars="28" aria-hidden="true"></span>
+    </div>
+    <div class="ctabs rv" role="tablist" id="ctabs" aria-label="Podcast concepts"></div>
+    <div id="conceptOut" role="tabpanel" aria-live="polite"></div>
+
+    <div class="deck rv">
+      <div>
+        <p class="kicker">The question deck</p>
+        <h3 class="h3">Draw a question I'd ask on the mic.</h3>
+        <p class="lede" style="font-size:16px">Drag a card right to save it to your episode, left to skip. Or use the buttons and arrow keys.</p>
+        <div class="dk-ctrl"><button class="btn" id="dkSkip">← Skip</button><button class="btn" id="dkShuffle">Shuffle</button><button class="btn solid" id="dkSave">Save →</button></div>
+      </div>
+      <div class="stack" id="stack" tabindex="0" role="group" aria-label="Interview question cards. Right arrow saves, left arrow skips."></div>
+      <div class="ep">
+        <h4>Your episode</h4>
+        <p class="note" style="margin:0">Saved questions, about four minutes each.</p>
+        <ol id="epList"></ol>
+        <p class="empty" id="epEmpty">No questions saved yet. Swipe right on one you'd want to hear answered.</p>
+        <div class="time"><span id="epCount">0 questions</span><b id="epMin">0 min</b></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" id="epCopy" style="min-height:44px;padding:8px 16px;font-size:14px">Copy questions</button><button class="btn" id="epClear" style="min-height:44px;padding:8px 16px;font-size:14px">Clear</button></div>
+        <p class="note" id="epStatus" role="status" style="min-height:1.2em"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ROOM ============ -->
+<style>
+#research{overflow:hidden}
+#research .r-head{display:grid;grid-template-columns:1fr 1fr;gap:24px 60px;align-items:end;margin-bottom:40px}
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps button{min-height:88px;text-align:left;padding:14px;border:0;background:none;border-right:1px solid var(--line);position:relative;transition:background .3s}
+.steps button:last-child{border-right:0}
+.steps button small{display:block;color:var(--red2);font-weight:700;font-size:13px}
+.steps button span{font:400 clamp(19px,1.7vw,24px) var(--serif)}
+.steps button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:0;transition:transform .5s}
+.steps button[aria-pressed=true]{background:rgba(247,245,242,.05)}
+.steps button[aria-pressed=true]::after{transform:none}
+.r-body{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+.r-step h3{font:400 34px/1.1 var(--serif);margin:0 0 10px}
+.r-step p{color:var(--mute);margin:0 0 14px}
+.r-step .case{border-left:2px solid var(--red);padding:4px 0 4px 16px;color:var(--ink)}
+.r-detail{margin-top:22px;border:1px solid var(--line);border-radius:10px;padding:18px;background:rgba(22,22,22,.7);min-height:120px}
+.r-detail h4{font:400 24px var(--serif);margin:0 0 10px}
+.r-detail dl{margin:0;display:grid;gap:8px;font-size:14px}
+.r-detail dt{color:var(--red2);font-size:12px;font-weight:700}
+.r-detail dd{margin:0;color:#d9d4cf}
+.board{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"a0 a1 a2" "a3 q a4" "a5 a6 a7";gap:22px 18px;padding:26px;border-radius:14px;background:radial-gradient(circle at 50% 50%,rgba(110,10,23,.25),transparent 70%),rgba(22,22,22,.6);border:1px solid var(--line)}
+.board svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;overflow:visible}
+.board path{fill:none;stroke:var(--red2);stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 0 4px rgba(215,16,43,.7))}
+.board path.on{stroke-dashoffset:0}
+.bq,.bc{position:relative;z-index:1;border-radius:6px;padding:16px 14px 14px;text-align:left}
+.bq{grid-area:q;background:var(--paper);color:var(--pink);transform:rotate(-1.5deg);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.bq small{display:block;color:var(--pred);font-weight:700;font-size:12px}
+.bq b{display:block;font:400 22px/1.15 var(--serif);margin-top:4px}
+.bc{border:1px solid var(--line);background:#141414;transition:transform .4s,opacity .4s,border-color .3s,background .3s;min-height:96px}
+.bc:nth-child(odd){transform:rotate(1deg)}.bc:nth-child(even){transform:rotate(-1deg)}
+.bc::before,.bq::before{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--red);box-shadow:0 2px 6px rgba(0,0,0,.6),inset -2px -2px 0 rgba(0,0,0,.25);z-index:3}
+.bc b{display:block;font-size:15px}
+.bc small{display:block;color:var(--mute);font-size:12px;margin-top:4px}
+.bc.dim{opacity:.35}
+.bc.sel{border-color:var(--red2);background:rgba(215,16,43,.12)}
+.bc:hover{transform:rotate(0) scale(1.03)}
+.hyp{margin-top:18px;display:grid;gap:8px}
+.hyp p{margin:0;padding:12px 14px;border-radius:8px;background:rgba(215,16,43,.09);font-size:14px}
+.hyp b{color:var(--red2)}
+@media(max-width:960px){#research .r-head,.r-body{grid-template-columns:1fr}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.steps button{border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:1fr;grid-template-areas:"q" "a0" "a1" "a2" "a3" "a4" "a5" "a6" "a7";padding:18px}.board svg{display:none}}
+</style>
+<section id="research" data-word="Question" class="band" aria-labelledby="rT">
+  <div class="wrap">
+    <div class="r-head rv">
+      <div><p class="kicker">The research room</p><h2 class="h2 split" id="rT">Every compelling story begins with a better question.</h2></div>
+      <p class="lede">Four years of business and data analysis taught me to research before I decide. Choose a step and watch the board connect the evidence to the question.</p>
+    </div>
+    <div class="steps rv" id="steps" role="group" aria-label="Research framework steps"></div>
+    <div class="r-body">
+      <div class="rv">
+        <div class="r-step" id="stepOut" aria-live="polite"></div>
+        <div class="r-detail" id="bDetail" aria-live="polite"><h4>Open a card on the board</h4><p class="note" style="margin:0">Each card holds the research question, the method and what it produces.</p></div>
+        <div class="hyp"><p><b>Hypothesis to test —</b> Listeners may respond better to conversational Marathi that mixes in Hindi and English than to formal Marathi.</p><p><b>Hypothesis to test —</b> Short clips may bring in new listeners, while full episodes build loyalty.</p></div>
+      </div>
+      <div class="rv">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:12px"><strong style="font:400 24px var(--serif)">The investigation board</strong><span class="tag" style="color:var(--red2)">Sample research plan · no data collected</span></div>
+        <div class="board" id="board"><svg id="strings" aria-hidden="true"></svg><div class="bq"><small>The question</small><b>Understanding the Marathi podcast audience</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<style>
+#process{overflow:hidden}
+.p-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,72px);margin-top:40px}
+.pipe{display:grid}
+.pipe button{display:flex;align-items:center;gap:16px;min-height:58px;padding:8px 14px;border:0;border-radius:8px;background:none;text-align:left;font:400 clamp(22px,2.2vw,30px) var(--serif);color:var(--mute);transition:color .3s,background .3s}
+.pipe button small{font:700 12px var(--sans);width:28px;height:28px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;flex:none}
+.pipe button[aria-pressed=true]{color:var(--ink);background:rgba(247,245,242,.05)}
+.pipe button[aria-pressed=true] small{background:var(--red);border-color:var(--red);color:#fff}
+.p-card{position:sticky;top:96px;align-self:start;border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,34px);background:rgba(22,22,22,.8);animation:chin .5s ease}
+.p-card h3{font:400 38px/1.05 var(--serif);margin:10px 0 12px}
+.p-card p{color:#d9d4cf;margin:0 0 14px}
+.p-card .ev{border-top:1px solid var(--line);padding-top:14px;font-size:15px}
+.p-card .ev b{display:block;font-size:12px;color:var(--red2);margin-bottom:4px}
+.lvl-d{color:var(--ink)}.lvl-t{color:var(--mute)}
+.strengths{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:56px}
+.strengths div{background:rgba(10,10,10,.92);padding:20px;transition:background .3s}
+.strengths div:hover{background:rgba(215,16,43,.12)}
+.strengths b{display:block;font:400 22px var(--serif);margin-bottom:6px}
+.strengths p{margin:0;color:var(--mute);font-size:14px}
+@media(max-width:860px){.p-g{grid-template-columns:1fr}.p-card{position:static}}
+</style>
+<section id="process" data-word="Process" class="band" aria-labelledby="pT">
+  <div class="wrap">
+    <div class="rv"><p class="kicker">The way I work</p><h2 class="h2 split" id="pT">From idea to execution.</h2><p class="lede">The full content cycle, stage by stage, with an honest note on where I've already done it and where my experience is transferable. Choose a stage.</p></div>
+    <div class="p-g">
+      <div class="pipe rv" id="pipe" role="group" aria-label="Content workflow stages"></div>
+      <div id="pOut" aria-live="polite"></div>
+    </div>
+    <div class="strengths rv">
+      <div><b>Working independently</b><p>Built Sazeri from concept to content without a team to hand stages to.</p></div>
+      <div><b>Coordinating people</b><p>Aligned cross-functional teams on specifications as a business analyst.</p></div>
+      <div><b>Stakeholder communication</b><p>Turned analysis into decision-ready summaries for business stakeholders.</p></div>
+      <div><b>Managing execution</b><p>Shipped 15+ dashboards that teams adopted for day-to-day monitoring.</p></div>
+      <div><b>Creative problem-solving</b><p>Scripted reels as paired AI prompts to produce video without a crew.</p></div>
+      <div><b>Organising deliverables</b><p>Documented requirements and specifications so work could move cleanly.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<style>
+#skills{overflow:hidden;background:rgba(18,18,18,.55)}
+.sk-head{display:grid;grid-template-columns:1fr 1fr;gap:24px 60px;align-items:end;margin-bottom:36px}
+.sk-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sk-col{border:1px solid var(--line);border-radius:12px;padding:18px;background:rgba(10,10,10,.6)}
+.sk-col h3{font:400 22px/1.15 var(--serif);margin:0 0 12px;color:var(--gold)}
+.sk-col div{display:flex;flex-wrap:wrap;gap:6px}
+.sk{min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:none;font-size:13px;font-weight:600;color:#d9d4cf;transition:all .25s}
+.sk:hover{border-color:var(--gold);color:var(--ink)}
+.sk[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.sk.p::after{content:" · P";color:var(--gold);font-weight:700}
+.sk[aria-pressed=true].p::after{color:#fff}
+.proof{margin-top:16px;border-radius:12px;padding:18px 20px;background:linear-gradient(120deg,rgba(110,10,23,.55),rgba(22,22,22,.9));border:1px solid rgba(201,168,124,.3);min-height:84px}
+.proof small{color:var(--gold);font-weight:700;font-size:12px}
+.proof p{margin:4px 0 0;font:400 clamp(20px,2vw,26px)/1.25 var(--serif)}
+.edu{display:grid;grid-template-columns:1fr 1.2fr;gap:14px;margin-top:44px}
+.edu>div{border:1px solid var(--line);border-radius:12px;padding:22px;background:rgba(10,10,10,.6)}
+.edu h3{font:400 26px/1.15 var(--serif);margin:0 0 4px}
+.edu small{color:var(--gold);font-weight:700;font-size:12px}
+.edu p{margin:6px 0 0;color:var(--mute)}
+.edu ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.edu li{display:flex;gap:10px;align-items:baseline}
+.edu li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);flex:none;transform:translateY(-2px)}
+@media(max-width:1000px){.sk-head,.edu{grid-template-columns:1fr}.sk-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sk-g{grid-template-columns:1fr}}
+
+.vp{position:relative;aspect-ratio:9/16;background:#000;border-radius:8px;overflow:hidden;margin:0;isolation:isolate;box-shadow:0 0 0 1px var(--line),0 40px 90px rgba(0,0,0,.6);transition:box-shadow .6s}
+.vp video{width:100%;height:100%;object-fit:cover}
+.vp .big{position:absolute;inset:0;margin:auto;width:92px;height:92px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(10,10,10,.45);backdrop-filter:blur(6px);display:grid;place-items:center;transition:transform .4s,opacity .4s,background .3s}
+.vp .big:hover{background:var(--red);border-color:var(--red)}
+.vp .big svg{width:30px;height:30px;margin-left:4px}
+.vp.playing .big{opacity:0;transform:scale(.7);pointer-events:none}
+.vp .bar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:6px;padding:28px 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
+.vp:hover .bar,.vp:focus-within .bar,.vp.playing .bar,.vp.touched .bar{opacity:1;transform:none}
+.vp .bar button{width:44px;height:44px;border:0;background:none;border-radius:50%;display:grid;place-items:center;flex:none}
+.vp .bar button:hover{background:rgba(255,255,255,.12)}
+.vp .bar svg{width:20px;height:20px}
+.vp .track{flex:1;height:44px;display:flex;align-items:center;cursor:pointer;touch-action:none}
+.vp .track i{display:block;height:3px;width:100%;background:rgba(255,255,255,.25);border-radius:2px;position:relative}
+.vp .track b{position:absolute;inset:0 auto 0 0;width:0;background:var(--red2);border-radius:2px}
+.vp .time{font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap;color:#ddd}
+.vp:fullscreen video{object-fit:contain}
+
+</style>
+<section id="skills" data-word="Skills" class="band" aria-labelledby="skT">
+  <div class="wrap">
+    <div class="sk-head rv">
+      <div><p class="kicker">Core competencies</p><h2 class="h2 split" id="skT">Every skill, with the proof behind it.</h2></div>
+      <p class="lede">Choose a skill to see where I've shown it. Skills marked P are shown through the proposals on this page rather than past roles.</p>
+    </div>
+    <div class="sk-g rv" id="skG"></div>
+    <div class="proof rv" id="proof" aria-live="polite"><small>WHERE IT SHOWS</small><p>Choose any skill above.</p></div>
+    <div class="edu rv">
+      <div><small>EDUCATION</small><h3>Bachelor of Computer Applications (BCA)</h3><p>Modern College of Arts, Science &amp; Commerce, Pune · Savitribai Phule Pune University · 2020</p></div>
+      <div><small>CERTIFICATIONS</small><ul><li>Google Data Analytics Professional Certificate</li><li>Google Advanced Data Analytics Professional Certificate</li><li>Anthropic: AI Fluency Framework Foundations</li><li>University of Helsinki: Elements of AI</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LANGUAGES ============ -->
+<style>
+#languages{background:var(--paper);color:var(--pink);overflow:hidden}
+#languages .kicker{color:var(--pred)}
+.l-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.ltabs{display:flex;gap:6px;margin:26px 0 0;flex-wrap:wrap}
+.ltabs button{min-height:48px;padding:8px 20px;border-radius:999px;border:1px solid rgba(10,10,10,.25);background:none;color:var(--pink);font-weight:700}
+.ltabs button[aria-selected=true]{background:var(--red);color:#fff;border-color:var(--red)}
+.lpanel{animation:chin .5s ease}
+.lpanel .big{font:400 clamp(54px,8vw,120px)/1 var(--serif);margin:0}
+.lpanel .big.deva{font-family:var(--deva);line-height:1.15}
+.lpanel .line{font:400 clamp(24px,2.6vw,34px)/1.25 var(--serif);margin:16px 0 8px}
+.lpanel .line.deva{font-family:var(--deva)}
+.lpanel small{color:var(--pmute);font-size:14px}
+.lpanel p.use{margin:18px 0 0;max-width:52ch}
+@media(max-width:860px){.l-g{grid-template-columns:1fr}}
+</style>
+<section id="languages" class="band paper" aria-labelledby="laT">
+  <div class="pfx" aria-hidden="true"><i class="pb"></i><i class="pb b2"></i><span class="pwm deva">आवाज</span></div>
+  <div class="wrap l-g">
+    <div class="rv">
+      <p class="kicker">Three languages, one voice</p>
+      <h2 class="h2 split" id="laT">Different languages. Different perspectives. One ability to connect.</h2>
+      <p style="max-width:56ch;color:var(--pmute);margin:0">Marathi, Hindi and English are all fluent for me. A guest can answer in the language they think in, and a story can reach listeners who'd never press play on a show that sounds foreign to them.</p>
+      <div class="ltabs" role="tablist" id="ltabs" aria-label="Languages"></div>
+    </div>
+    <div class="rv" id="lOut" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+<div class="marq rev" aria-hidden="true"><div><span>Let's talk about stories</span><b>•</b><span class="deva">मनापासून</span><b>•</b><span>Ideas</span><b>•</b><span>Perspectives</span><b>•</b><span class="deva">गोष्टी</span><b>•</b><span>Let's talk about stories</span><b>•</b><span class="deva">मनापासून</span><b>•</b><span>Ideas</span><b>•</b><span>Perspectives</span><b>•</b><span class="deva">गोष्टी</span><b>•</b></div></div>
+
+<!-- ============ CONTACT ============ -->
+<style>
+#contact{min-height:100svh;display:grid;align-items:center;overflow:hidden}
+.c-g{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,72px);align-items:start}
+.c-g .h1 .red{color:var(--red2);font-style:italic}
+.big-cta{display:inline-flex;align-items:center;gap:18px;margin:34px 0 10px;font:400 clamp(30px,4vw,56px)/1 var(--serif);text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:8px;transition:gap .4s,color .3s}
+.big-cta:hover{gap:30px;color:var(--red2)}
+.who{margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
+.who b{font:400 32px var(--serif);display:block}
+.who span{color:var(--mute);font-size:15px}
+.c-list{display:grid;gap:10px}
+.c-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;text-decoration:none;background:rgba(10,10,10,.55);transition:border-color .3s,background .3s}
+.c-row:hover{border-color:var(--red);background:rgba(215,16,43,.08)}
+.c-row small{display:block;font-size:12px;color:var(--mute);font-weight:700}
+.c-row span{overflow-wrap:anywhere}
+.c-row .ico{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:none}
+.c-row .pill{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;font-weight:700;font-size:13px}
+.c-row .pill:hover{border-color:var(--red)}
+form.msg{margin-top:10px;display:grid;gap:10px;border:1px solid var(--line);border-radius:10px;padding:18px;background:rgba(10,10,10,.55)}
+form.msg label{font-size:13px;font-weight:700;color:var(--mute)}
+form.msg input,form.msg textarea{width:100%;font:16px var(--sans);color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+form.msg textarea{min-height:110px;resize:vertical}
+.status{font-size:14px;color:var(--ink);min-height:1.4em;margin:0}
+footer{padding:26px max(5vw,18px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute);background:rgba(10,10,10,.7)}
+@media(max-width:860px){.c-g{grid-template-columns:1fr}}
+</style>
+<section id="contact" data-word="Stories" class="band" aria-labelledby="cT">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="wrap c-g">
+    <div class="rv">
+      <p class="kicker">Let's create something meaningful</p>
+      <h2 class="h1 split" id="cT">Good content gets attention. Great storytelling <span class="red">stays with people.</span></h2>
+      <p class="lede" style="margin-top:22px">I'm interested in ideas, people, perspectives and conversations that deserve to be heard. If you're building content, media, podcasts or a creative team, including a content head role, I'd like to hear from you.</p>
+      <a class="big-cta mag" href="mailto:manasirawas26@gmail.com?subject=Let's%20talk%20about%20stories">Let's talk about stories. <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="deva" style="font:400 clamp(20px,2vw,26px)/1.4 var(--deva);color:var(--gold);margin:6px 0 0">चला, गोष्टींबद्दल बोलूया.</p>
+      <div class="who"><b>Manasi Rawas</b><span>Content Strategy | Research | Storytelling | Creative Media · Pune, India</span></div>
+    </div>
+    <div class="rv">
+      <div class="c-list">
+        <div class="c-row"><a href="mailto:manasirawas26@gmail.com" style="text-decoration:none"><small>EMAIL</small><span>manasirawas26@gmail.com</span></a><button class="ico" id="copyMail" aria-label="Copy email address"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+        <div class="c-row"><span><small>PHONE / WHATSAPP</small><span id="phoneTxt">Shown on request</span></span><button class="pill" id="phoneBtn">Show number</button></div>
+        <a class="c-row" href="https://www.linkedin.com/in/manasi-rawas-analytics/" target="_blank" rel="noopener"><span><small>LINKEDIN</small>linkedin.com/in/manasi-rawas-analytics</span><span class="ico" aria-hidden="true">↗</span></a>
+        <a class="c-row" href="https://www.instagram.com/manna_26/" target="_blank" rel="noopener"><span><small>INSTAGRAM — PERSONAL</small>@manna_26</span><span class="ico" aria-hidden="true">↗</span></a>
+        <a class="c-row" href="https://www.instagram.com/sazeristudio/" target="_blank" rel="noopener"><span><small>INSTAGRAM — SAZERI STUDIO</small>@sazeristudio</span><span class="ico" aria-hidden="true">↗</span></a>
+        <a class="c-row" href="https://style-ai-indol.vercel.app/" target="_blank" rel="noopener"><span><small>STYLE AI — FASHION PRODUCT</small>style-ai-indol.vercel.app</span><span class="ico" aria-hidden="true">↗</span></a>
+        <a class="c-row" id="cvLink" href="assets/Manasi_Rawas_Resume.pdf" target="_blank" rel="noopener"><span><small>RESUME</small>Download my resume (PDF)</span><span class="ico" aria-hidden="true">↓</span></a>
+      </div>
+      <form class="msg" id="msgForm" novalidate>
+        <label for="mName">Your name</label><input id="mName" name="name" autocomplete="name" required>
+        <label for="mText">What story are we telling?</label><textarea id="mText" name="text" required></textarea>
+        <button class="btn solid" type="submit" style="justify-self:start">Contact me</button>
+        <p class="status" id="mStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<footer><span>© 2026 Manasi Rawas · Pune, India · <a href="https://www.instagram.com/manna_26/" target="_blank" rel="noopener">@manna_26</a> · <a href="https://www.instagram.com/sazeristudio/" target="_blank" rel="noopener">@sazeristudio</a></span><span>Podcast concepts and the research plan are original proposals, not published work.</span></footer>
+
+<!-- ============ OVERLAYS ============ -->
+<style>
+.modal{position:fixed;inset:0;z-index:85;display:none;place-items:center;padding:max(3vw,12px);background:rgba(5,5,5,.92);backdrop-filter:blur(8px)}
+.modal.open{display:grid;animation:fadein .4s ease}
+@keyframes fadein{from{opacity:0}}
+.m-box{position:relative;width:min(1100px,100%);max-height:92svh;overflow:auto;animation:rise .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes rise{from{transform:translateY(30px) scale(.98)}}
+.m-x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(10,10,10,.8);z-index:2;display:grid;place-items:center}
+.lb{display:grid;place-items:center;gap:12px}
+.lb img{max-height:80svh;width:auto;border-radius:4px}
+.lb .vp{height:80svh;width:auto;aspect-ratio:9/16;max-width:100%}
+.lb .cap{text-align:center;color:var(--mute);font-size:14px;max-width:60ch}
+.lb .cap b{display:block;font:400 26px var(--serif);color:var(--ink)}
+.lb-nav[hidden]{display:none}
+.lb-nav{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(10,10,10,.7);display:grid;place-items:center;z-index:2}
+.epm{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,4vw,44px)}
+.epm h3{font:400 clamp(30px,4vw,52px)/1.05 var(--serif);margin:6px 0 12px}
+.epm .rs{display:grid;margin-top:20px}
+.epm .rs div{display:grid;grid-template-columns:90px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.epm .rs b{color:var(--red2);font-size:14px;white-space:nowrap}
+.totop{position:fixed;right:18px;bottom:18px;z-index:55;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(10,10,10,.85);display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s}
+.totop.show{opacity:1;pointer-events:auto;transform:none}
+.totop:hover{border-color:var(--red)}
+.scene{position:fixed;left:12px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;z-index:55;display:flex;align-items:center;gap:12px;padding:16px 8px;border-radius:999px;background:rgba(10,10,10,.85);border:1px solid var(--line);font-size:13px;backdrop-filter:blur(8px)}
+.scene b{color:var(--red2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.scene i{height:64px;width:2px;background:var(--line);display:block}
+.scene em{display:block;width:100%;height:100%;background:var(--red);transform-origin:50% 100%;transform:scaleY(0)}
+@media(max-width:1279px){.scene{display:none}}
+</style>
+<style>
+/* charcoal instead of white for the plan, Sazeri and languages sections */
+#plan,#sazeri,#languages{--paper:#151515;--pink:#F2EEE8;--pmute:#A8A097;--pred:var(--gold);background:linear-gradient(180deg,rgba(21,21,21,.94),rgba(14,14,14,.9))}
+.pfx::before{background-image:radial-gradient(rgba(201,168,124,.28) 1.2px,transparent 1.6px)}
+.pb{background:radial-gradient(circle at 35% 35%,rgba(215,16,43,.28),rgba(215,16,43,0) 66%)}
+.pb.b2{background:radial-gradient(circle,rgba(110,10,23,.35),transparent 66%)}
+.pwm{color:rgba(201,168,124,.05)}
+.show .front{background:#0D0D0D;color:var(--ink);border:1px solid var(--line)}
+.show .front small{color:var(--gold);opacity:1}
+.deliv{background:linear-gradient(135deg,var(--ox),#1a0509);color:var(--ink);border:1px solid rgba(201,168,124,.25)}
+.deliv small{color:var(--gold)}
+.phase li{border-top-color:var(--line)}
+.phase li::before{background:var(--red);color:#fff}
+.phase-nav{border-bottom-color:var(--line)}
+.ci{background:#1b1b1b;color:var(--ink);border-color:var(--line)}
+.ci.long{background:var(--ox);color:#fff}.ci.long small{color:var(--gold)}
+.ci.clip small{color:var(--red2)}
+.cal-detail{background:#121212;border-color:var(--line)}
+.cal-detail b{color:var(--gold)}
+.pchips button{border-color:var(--line);color:var(--ink)}
+.pchips button[aria-pressed=true]{background:var(--gold);color:#0A0A0A;border-color:var(--gold)}
+.week{background:var(--line);border-color:var(--line)}
+.week div{background:#141414}.week div:hover{background:#1d1d1d}
+.week b{color:var(--gold)}
+.meas details{background:#141414;border-color:var(--line)}
+.pl-cta{border-top-color:var(--line)}
+.btn.dark{border-color:var(--line);color:var(--ink)}
+.btn.dark:hover{border-color:var(--gold)}
+.panel{border-top-color:var(--line)}
+.panel li{background:rgba(247,245,242,.04);border-color:var(--line)}
+.hs-bar{border-bottom-color:var(--line)}
+.typecard{background:linear-gradient(160deg,var(--ox),#0A0A0A);color:var(--ink);border:1px solid rgba(201,168,124,.25)}
+.typecard small{color:var(--gold);opacity:1}
+.slot{border-color:rgba(247,245,242,.22)}
+.flow div{border-top-color:var(--line)}
+.ltabs button{border-color:var(--line);color:var(--ink)}
+.bq{background:var(--gold);color:#0A0A0A}
+.bq small{color:var(--ox)}
+.jc .when,.p-card .ev b,.concept h4,.r-detail dt{color:var(--gold)}
+.lvl-d{color:var(--gold)}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Viewer">
+  <button class="m-x" id="mX" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-nav" id="lbPrev" style="left:12px" aria-label="Previous item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lb-nav" id="lbNext" style="right:12px" aria-label="Next item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="m-box" id="mBox"></div>
+</div>
+<button class="totop" id="toTop" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 15l6-6 6 6"/></svg></button>
+<div class="scene" id="scene" aria-hidden="true"><b>SC 01 / 10</b><span>Opening</span><i><em id="sceneBar"></em></i></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, fine=matchMedia('(pointer:fine)').matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const I={play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',pause:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>',vol:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',mute:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>',fs:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>'};
+
+/* waveforms */
+$$('.wave').forEach(w=>{const n=+(w.dataset.bars||12);w.innerHTML=Array.from({length:n},(_,i)=>`<i style="animation-delay:${(-Math.random()*1.1).toFixed(2)}s;animation-duration:${(.7+Math.random()*.8).toFixed(2)}s;height:${20+Math.round(Math.abs(Math.sin(i*1.7))*70)}%"></i>`).join('')});
+
+/* ON AIR light */
+const onair=$('#onair');const airReasons=new Set();
+const air=(k,on)=>{on?airReasons.add(k):airReasons.delete(k);onair.classList.toggle('lit',airReasons.size>0)};
+
+/* ---------- intro: countdown, spotlight, enter ---------- */
+const intro=$('#intro'),title=$('#introTitle'),cd=$('#cd');
+title.innerHTML=title.innerHTML.split(/(<em>.*?<\/em>|\s+)/).filter(Boolean).map((t,i)=>/^\s+$/.test(t)?t:`<span class="w" aria-hidden="true" style="animation-delay:${(.3+i*.06).toFixed(2)}s">${t}</span>`).join('');
+let go=false,entered=false,cdTimer=0;
+function startIntro(){if(go)return;go=true;clearTimeout(cdTimer);cd.classList.add('done');intro.classList.add('go');setTimeout(()=>{try{$('#enterBtn').focus({preventScroll:true})}catch(e){}},400)}
+function runCountdown(){let seen=false;try{seen=!!localStorage.getItem('mr-intro-seen');localStorage.setItem('mr-intro-seen','1')}catch(e){}if(reduce||seen){startIntro();return}let n=3;const num=$('#cdNum'),sw=$('#sweep');let t0=performance.now();
+ (function spin(t){if(go)return;const a=((t-t0)%480)/480*360;sw.style.setProperty('--a',a+'deg');requestAnimationFrame(spin)})(t0);
+ const tick=()=>{if(go)return;if(n===0){startIntro();return}num.textContent=n;n--;t0=performance.now();cdTimer=setTimeout(tick,480)};tick()}
+$('#cdSkip').addEventListener('click',startIntro);cd.addEventListener('click',startIntro);
+function enter(){if(entered)return;if(!go)startIntro();entered=true;intro.classList.add('gone');document.body.style.overflow='';setTimeout(()=>{intro.hidden=true;const h=$('#hero .h1');h.setAttribute('tabindex','-1');h.focus({preventScroll:true})},reduce?0:1100)}
+document.body.style.overflow='hidden';
+$('#enterBtn').addEventListener('click',enter);
+addEventListener('keydown',e=>{if(entered)return;if(['Enter',' ','Escape'].includes(e.key)){e.preventDefault();enter()}});
+intro.addEventListener('wheel',()=>{go?enter():startIntro()},{passive:true});
+runCountdown();
+const spot=$('#spot');
+if(fine&&!reduce){intro.addEventListener('pointermove',e=>{spot.style.setProperty('--x',e.clientX+'px');spot.style.setProperty('--y',e.clientY+'px')})}
+else if(!reduce){let a=0;(function f(){if(entered)return;a+=.01;spot.style.setProperty('--x',(52+20*Math.cos(a))+'%');spot.style.setProperty('--y',(36+10*Math.sin(a*1.4))+'%');requestAnimationFrame(f)})()}
+
+/* ---------- nav, progress, scene counter ---------- */
+const nav=$('#nav'),prog=$('#prog'),tt=$('#toTop'),sBar=$('#sceneBar');
+function onScroll(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight,p=h>0?y/h:0;prog.style.transform=`scaleX(${p})`;sBar.style.transform=`scaleY(${p})`;nav.classList.toggle('solid',y>40);tt.classList.toggle('show',y>innerHeight*1.2)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+tt.addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
+const menuBtn=$('#menuBtn'),links=$('#links');
+menuBtn.addEventListener('click',()=>{const o=links.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
+$$('#links a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
+const SC=[['hero','Opening'],['plan','The 90-day plan'],['journey','Experience'],['sazeri','Sazeri Studio'],['lab','The podcast lab'],['research','The research room'],['process','Idea to execution'],['skills','Skills and education'],['languages','Three languages'],['contact',"Let's talk"]];
+const scene=$('#scene');
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id,i=SC.findIndex(s=>s[0]===id);scene.querySelector('b').textContent=`SC ${String(i+1).padStart(2,'0')} / ${SC.length}`;scene.querySelector('span').textContent=SC[i][1];$$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));air('lab',id==='lab')}),{rootMargin:'-50% 0px -49% 0px'});
+SC.forEach(s=>so.observe($('#'+s[0])));
+
+/* ---------- headings: word reveal + reactive letters ---------- */
+function splitInto(el){[...el.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(' ');return}const hw=document.createElement('span');hw.className='hw';const inner=document.createElement('span');if(/[ऀ-ॿ]/.test(w))inner.textContent=w;else[...w].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;inner.append(s)});hw.append(inner);f.append(hw)});n.replaceWith(f)}else if(n.nodeType===1&&!n.classList.contains('hw'))splitInto(n)})}
+const HEADS=[...$$('.split'),$('#szT')];
+HEADS.forEach(h=>{h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());const box=document.createElement('span');box.setAttribute('aria-hidden','true');box.innerHTML=h.innerHTML;h.innerHTML='';h.append(box);splitInto(box);$$('.hw>span',h).forEach((s,i)=>s.style.transitionDelay=(i*45)+'ms')});
+const visHeads=new Set();
+const ho=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?visHeads.add(e.target):visHeads.delete(e.target)));HEADS.forEach(h=>ho.observe(h));
+let px=-999,py=-999,hq=false;
+function heat(){hq=false;for(const h of visHeads){for(const c of h.querySelectorAll('.ch')){const r=c.getBoundingClientRect(),d=Math.hypot(r.left+r.width/2-px,r.top+r.height/2-py);c.classList.toggle('hot',d<70)}}}
+if(fine&&!reduce){addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(!hq){hq=true;requestAnimationFrame(heat)}},{passive:true});addEventListener('scroll',()=>{if(!hq){hq=true;requestAnimationFrame(heat)}},{passive:true})}
+
+/* reveal */
+const rvo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvo.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>rvo.observe(el));
+
+/* ---------- video player ---------- */
+const fmt=t=>isFinite(t)?`0:${String(Math.floor(t)).padStart(2,'0')}`:'0:00';
+const players=[];
+function makePlayer(fig,onState){
+  const src=fig.dataset.src,poster=fig.dataset.poster,label=fig.dataset.label||'Video';
+  fig.innerHTML=`<video playsinline preload="metadata" poster="${esc(poster)}" src="${esc(src)}" aria-label="${esc(label)}"></video><button class="big" aria-label="Play ${esc(label)}">${I.play}</button><div class="bar"><button class="pp" aria-label="Play">${I.play}</button><div class="track" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i><b></b></i></div><span class="time">0:00</span><button class="mu" aria-label="Mute">${I.vol}</button><button class="fsb" aria-label="Fullscreen">${I.fs}</button></div>`;
+  const v=$('video',fig),pp=$('.pp',fig),big=$('.big',fig),tr=$('.track',fig),fill=$('.track b',fig),tm=$('.time',fig),mu=$('.mu',fig);
+  const toggle=()=>{if(v.paused){players.forEach(p=>p!==v&&p.pause());v.play().catch(()=>{})}else v.pause()};
+  big.addEventListener('click',toggle);pp.addEventListener('click',toggle);v.addEventListener('click',toggle);
+  v.addEventListener('play',()=>{fig.classList.add('playing');pp.innerHTML=I.pause;pp.setAttribute('aria-label','Pause');air('video',true);onState&&onState(true)});
+  v.addEventListener('pause',()=>{fig.classList.remove('playing');pp.innerHTML=I.play;pp.setAttribute('aria-label','Play');air('video',players.some(p=>!p.paused));onState&&onState(false)});
+  v.addEventListener('ended',()=>{v.currentTime=0});
+  v.addEventListener('timeupdate',()=>{const p=v.duration?v.currentTime/v.duration*100:0;fill.style.width=p+'%';tm.textContent=fmt(v.currentTime)+' / '+fmt(v.duration);tr.setAttribute('aria-valuenow',Math.round(p))});
+  v.addEventListener('loadedmetadata',()=>{tm.textContent='0:00 / '+fmt(v.duration)});
+  mu.addEventListener('click',()=>{v.muted=!v.muted;mu.innerHTML=v.muted?I.mute:I.vol;mu.setAttribute('aria-label',v.muted?'Unmute':'Mute')});
+  $('.fsb',fig).addEventListener('click',()=>{try{if(document.fullscreenElement)document.exitFullscreen();else if(fig.requestFullscreen)fig.requestFullscreen().catch(()=>v.webkitEnterFullscreen&&v.webkitEnterFullscreen());else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()}catch(e){}});
+  const seek=e=>{const r=tr.getBoundingClientRect();const x=clamp((e.clientX-r.left)/r.width,0,1);if(v.duration)v.currentTime=x*v.duration};
+  tr.addEventListener('pointerdown',e=>{seek(e);tr.setPointerCapture(e.pointerId);const mv=ev=>seek(ev);tr.addEventListener('pointermove',mv);tr.addEventListener('pointerup',()=>tr.removeEventListener('pointermove',mv),{once:true})});
+  tr.addEventListener('keydown',e=>{if(!v.duration)return;if(e.key==='ArrowRight'){v.currentTime=Math.min(v.duration,v.currentTime+1);e.preventDefault()}if(e.key==='ArrowLeft'){v.currentTime=Math.max(0,v.currentTime-1);e.preventDefault()}});
+  fig.addEventListener('touchstart',()=>fig.classList.add('touched'),{passive:true});
+  players.push(v);return v;
+}
+$('#watchBtn').addEventListener('click',()=>{openModal(`<div class="lb"><figure class="vp" data-src="assets/reel-01.mp4" data-poster="assets/reel-01-poster.jpg" data-label="Portrait reel"></figure><p class="cap"><b>Portrait reel</b>9 seconds, original sound</p></div>`,false);const v=makePlayer($('.vp',mBox));v.muted=false;v.play().catch(()=>{})});
+const flipCard=$('#flipCard');flipCard.addEventListener('click',()=>flipCard.classList.toggle('on'));
+
+/* ---------- Sazeri horizontal scroll story ---------- */
+const hs=$('#hs'),hsTrack=$('#hsTrack'),hsFill=$('#hsFill'),hsBtns=$$('#hsBar button');
+const pinOK=()=>!reduce&&innerWidth>860&&innerHeight>560;
+function hsLayout(){hs.classList.toggle('pin',pinOK());if(!hs.classList.contains('pin')){hsTrack.style.transform='';hsBtns.forEach((b,i)=>b.classList.toggle('on',i===0));hsFill.style.transform='scaleX(1)'}hsMove()}
+function hsMove(){if(!hs.classList.contains('pin'))return;const r=hs.getBoundingClientRect(),span=r.height-innerHeight,p=clamp(-r.top/span,0,1);hsTrack.style.transform=`translateX(${-(p*5/6*100).toFixed(3)}%)`;hsFill.style.transform=`scaleX(${p})`;const a=Math.round(p*5);hsBtns.forEach((b,i)=>b.classList.toggle('on',i===a))}
+hsBtns.forEach((b,i)=>b.addEventListener('click',()=>{if(hs.classList.contains('pin')){const top=hs.getBoundingClientRect().top+scrollY,span=hs.offsetHeight-innerHeight;scrollTo({top:top+span*i/5,behavior:reduce?'auto':'smooth'})}else hsTrack.children[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}));
+addEventListener('scroll',hsMove,{passive:true});addEventListener('resize',hsLayout);hsLayout();
+
+/* ---------- research board ---------- */
+const STEPS=[
+ ['Discover','Identify the subject, context and opportunity.','Frame the question: who listens to Marathi podcasts today, what do they want more of, and where is no one serving them yet?'],
+ ['Investigate','Research the topic, sources, audience and relevant information.','Catalogue Marathi shows, read listener comments, interview listeners and review whatever channel data the network can share.'],
+ ['Connect','Identify patterns, perspectives and meaningful insights.','Cluster what listeners say into needs, map them against existing shows and mark the gaps.'],
+ ['Narrate','Turn information into an engaging story.','Write the findings as listener portraits and a one-page story the team can rally around, not a spreadsheet.'],
+ ['Deliver','Translate the research into content and communication.','Turn each gap into an episode idea, a guest shortlist and a short-form clip plan.'],
+ ['Evaluate','Understand the response and improve future content.','Agree what to measure before launch, review it after each episode and feed it back into the next plan.']];
+const AREAS=[
+ {s:1,a:'Audience interests',q:'What do Marathi-speaking listeners keep coming back to, and why?',m:'Listener interviews; reading comments on existing Marathi shows.',o:'Listener portraits with their motivations.'},
+ {s:1,a:'Content preferences',q:'Long conversations or short clips? Pure Marathi or mixed language?',m:'Short community survey; retention review of the network\'s own episodes, if shared.',o:'Format and language guidelines.'},
+ {s:0,a:'Podcast categories',q:'Which genres exist in Marathi audio and video today, and how crowded is each?',m:'Catalogue of shows on major platforms, tagged by genre, format and length.',o:'A category map.'},
+ {s:2,a:'Competitor & creator analysis',q:'Who else serves this audience, and where do they overlap or leave space?',m:'Grid of shows by tone, format, guest type and publishing rhythm.',o:'Positioning gaps.'},
+ {s:3,a:'Storytelling formats',q:'Which structures hold attention: interview, narrative, panel, solo essay?',m:'Breakdown of episode structures and the first 60 seconds of each.',o:'Recommended episode templates.'},
+ {s:4,a:'Guest selection',q:'Which guests bring a real story, not just a known name?',m:'Guest scorecard: story strength, relevance, credibility, reach.',o:'A ranked guest shortlist.'},
+ {s:2,a:'Content gaps',q:'What do listeners ask about that no Marathi show answers well?',m:'Comment requests, search trends and audience Q&A.',o:'A topic backlog.'},
+ {s:5,a:'Engagement opportunities',q:'Where can listeners take part, not just listen?',m:'Clip tests, community posts, listener questions read on air.',o:'An engagement plan with measures agreed upfront.'}];
+let step=-1;
+$('#steps').innerHTML=`<button aria-pressed="true" data-i="-1"><small>ALL</small><span>Full board</span></button>`+STEPS.map((s,i)=>`<button aria-pressed="false" data-i="${i}"><small>${String(i+1).padStart(2,'0')}</small><span>${s[0]}</span></button>`).join('');
+const board=$('#board'),svg=$('#strings');
+board.insertAdjacentHTML('beforeend',AREAS.map((a,i)=>`<button class="bc" style="grid-area:a${i}" data-i="${i}"><b>${a.a}</b><small>${STEPS[a.s][0]}</small></button>`).join(''));
+const bq=$('.bq',board),bcs=$$('.bc',board);
+function strings(){const br=board.getBoundingClientRect(),qr=bq.getBoundingClientRect(),qx=qr.left+qr.width/2-br.left,qy=qr.top+qr.height/2-br.top;
+ svg.setAttribute('viewBox',`0 0 ${br.width} ${br.height}`);
+ svg.innerHTML=bcs.map((c,i)=>{const r=c.getBoundingClientRect(),x=r.left+r.width/2-br.left,y=r.top-br.top+2,mx=(qx+x)/2,my=Math.max(qy,y)+50;return `<path pathLength="1" data-i="${i}" d="M${qx.toFixed(1)} ${(qr.top-br.top+2).toFixed(1)} Q ${mx.toFixed(1)} ${my.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}"/>`}).join('');
+ requestAnimationFrame(()=>requestAnimationFrame(lightStrings))}
+function lightStrings(){$$('path',svg).forEach(p=>{const a=AREAS[+p.dataset.i];p.classList.toggle('on',step<0||a.s===step)})}
+function drawStep(){const out=$('#stepOut');if(step<0)out.innerHTML=`<p class="kicker">Six steps</p><h3>Discover to evaluate</h3><p>Every card on the board answers one part of the main question. Choose a step to see which pieces of evidence it pulls in.</p>`;else{const s=STEPS[step];out.innerHTML=`<p class="kicker">Step ${step+1} of 6</p><h3>${s[0]}</h3><p>${s[1]}</p><p class="case"><b>In the sample study:</b> ${s[2]}</p>`}
+ $$('#steps button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===step));bcs.forEach((c,i)=>c.classList.toggle('dim',step>=0&&AREAS[i].s!==step));
+ $$('path',svg).forEach(p=>p.classList.remove('on'));setTimeout(lightStrings,reduce?0:60)}
+function openCard(i){const a=AREAS[i];bcs.forEach((c,j)=>c.classList.toggle('sel',j===i));$('#bDetail').innerHTML=`<h4>${a.a}</h4><dl><dt>Question</dt><dd>${a.q}</dd><dt>Method</dt><dd>${a.m}</dd><dt>Output</dt><dd>${a.o}</dd><dt>Step</dt><dd>${STEPS[a.s][0]}</dd></dl>`}
+$('#steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;step=+b.dataset.i;drawStep()});
+board.addEventListener('click',e=>{const c=e.target.closest('.bc');if(c)openCard(+c.dataset.i)});
+const bro=new ResizeObserver(strings);bro.observe(board);
+const bio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){strings();bio.disconnect()}}),{threshold:.3});bio.observe(board);
+drawStep();
+
+/* ---------- podcast lab ---------- */
+const SEGC=['#D7102B','#9A0C20','#6E0A17','#3a3a3a','#262626'];
+const C=[
+ {t:'Beyond the Resume',k:'Concept 01',intro:'People, careers and identity: the person behind the job title. Each episode follows one guest through the decisions a CV never shows: the detour, the doubt, the conversation that changed course.',aud:'Working professionals and students, 20 to 40, in Maharashtra and the Marathi diaspora, who are deciding what to do next.',themes:['Leaving a "safe" career','Building a second identity outside work','Small-town roots, city ambitions','When your parents\' dream wasn\'t yours'],guests:['A professional who switched fields after ten years','A first-generation graduate','A founder of a small local business','A person who returned home and rebuilt there'],seg:[['Cold open',3],['The résumé',8],['The real story',22],['The turn',12],['Advice to self',5]],research:'Read the guest\'s public work, talk to one person who knew them before the turning point, and list three questions their CV can\'t answer.',open:'Every résumé is a highlight reel. Tonight we look at what got edited out: the year that doesn\'t appear, the job that almost broke them, and the decision no one understood at the time.',q:['Which line on your résumé are you proudest of, and which one hides the most?','What were you doing in the gap that no one ever asks about?','Who disagreed most with your decision, and were they partly right?','What did changing careers cost you that you didn\'t expect?','If you rewrote your résumé honestly, what would the first line say?'],shorts:['"The line I left off my CV": 45-second confessions','Before and after: one photo from each chapter of the guest\'s career','A listener question answered by the guest in 30 seconds'],ep:{t:'The year that isn\'t on my CV',log:'A guest walks through the year they took off, what it cost, and why it shaped everything after.'}},
+ {t:'The Other Side of Success',k:'Concept 02',intro:'Untold journeys behind achievement: the failures, sacrifices and lessons that never make the felicitation photo. The format treats the setback as the story, not the footnote.',aud:'Ambitious listeners who see others\' wins online and want an honest picture of what it took.',themes:['The failure before the breakthrough','What success cost the family','Luck, privilege and honesty about both','Life after reaching the goal'],guests:['An athlete or artist from Maharashtra after a public setback','An entrepreneur who closed a business before succeeding','A family member of someone well known','A coach or teacher behind others\' success'],seg:[['Cold open',2],['The headline',6],['Underneath it',20],['The cost',14],['What remains',8]],research:'Collect the public "success story" first, then look for what it leaves out: earlier interviews, local news, the people around them.',open:'You\'ve seen the result: the medal, the launch, the full house. You haven\'t seen the night before, the money borrowed, the people who stopped believing. That\'s where we start.',q:['When did you first think you might fail completely?','What does your family remember about that time that you\'d rather forget?','How much of your success was luck, honestly?','What did you give up that you can never get back?','What would you tell someone who is about to make the same sacrifice?'],shorts:['"The night before": one sentence about the lowest point','Myth versus reality cards on a well-known success story','The cost in one number, with the guest explaining it'],ep:{t:'The business I had to close',log:'A founder talks through the first venture that failed and what it taught them for the one that worked.'}},
+ {t:'Don Pidhya, Ek Prashna',k:'Concept 03 · दोन पिढ्या, एक प्रश्न',intro:'Two generations, one question. Each episode puts the same question to two people from different generations of the same world: a grandmother and her granddaughter, a retired teacher and a new one, a farmer and his engineer son.',aud:'Marathi families, especially listeners who watch with parents or grandparents, and a diaspora that wants to stay close to home. It sits alongside the network\'s current shows rather than overlapping them.',themes:['Money: saving then, spending now','Marriage and choosing a partner','Work: one job for life or many careers','Technology inside the family'],guests:['Grandparent and grandchild pairs','A retired and a new professional in the same field','A parent and child who run a family business','Family pairs nominated by listeners'],seg:[['Cold open',3],['Then',12],['Now',12],['Face to face',15],['What I learned from you',6]],research:'Pre-interview each guest separately with the same questions, find where their answers differ most, and build the episode around that gap.',open:'Ask your grandmother and your daughter the same question and you get two different worlds. Tonight: one question, two generations, and one table between them.',q:['What did your generation get right that mine is forgetting?','What did you give up that I take for granted?','What scared you most at my age?','What have you always wanted to ask me but never have?','If we swapped lives for a week, what would surprise you most?'],shorts:['Same question, two answers: split-screen clips','"What I learned from you": 30-second closing moments','Listener families send in their own two-generation answers'],ep:{t:'Money: then and now',log:'A grandmother who saved coin by coin and a granddaughter who pays with her phone talk through what money means to each of them.'}}];
+let ci=0;
+$('#ctabs').innerHTML=C.map((c,i)=>`<button role="tab" aria-selected="${i===0}" tabindex="${i?-1:0}" data-i="${i}" id="ct${i}"><small>${c.k}</small><span>${c.t}</span></button>`).join('');
+function drawC(){const c=C[ci],tot=c.seg.reduce((a,s)=>a+s[1],0);
+ $$('#ctabs button').forEach((b,i)=>{b.setAttribute('aria-selected',i===ci);b.tabIndex=i===ci?0:-1});
+ $('#conceptOut').setAttribute('aria-labelledby','ct'+ci);
+ $('#conceptOut').innerHTML=`<div class="concept"><div><p class="open">“${c.open}”</p><span class="tag" style="color:var(--mute)">Opening narrative · proposed concept</span><h4>Concept</h4><p>${c.intro}</p><h4>Intended audience</h4><p>${c.aud}</p><h4>Episode themes</h4><ul>${c.themes.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Possible guest profiles</h4><ul>${c.guests.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4 style="margin-top:0">Episode structure · about ${tot} minutes</h4><div class="seg" aria-hidden="true">${c.seg.map((s,i)=>`<span style="flex:${s[1]};background:${SEGC[i]}">${s[1]>=8?s[0]:''}</span>`).join('')}</div><div class="seglist">${c.seg.map(s=>`<span><b>${s[0]}</b> · ${s[1]} min</span>`).join('')}</div><h4>Research approach</h4><p>${c.research}</p><h4>Five sample interview questions</h4><ol class="qs">${c.q.map(x=>`<li>${x}</li>`).join('')}</ol><h4>Short-form content</h4><ul>${c.shorts.map(x=>`<li>${x}</li>`).join('')}</ul><div class="lab-actions"><button class="btn solid" id="epBtn">Explore episode <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div></div>`;
+ $('#epBtn').addEventListener('click',openEp)}
+const ct=$$('#ctabs button');
+ct.forEach((b,i)=>{b.addEventListener('click',()=>{ci=i;drawC()});b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'){ci=(i+1)%3;drawC();ct[ci].focus();e.preventDefault()}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){ci=(i+2)%3;drawC();ct[ci].focus();e.preventDefault()}})});
+drawC();
+
+/* ---------- swipeable question deck ---------- */
+const QS=C.flatMap(c=>c.q.map(q=>({c:c.t,q})));
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let order=shuffle(QS.map((_,i)=>i)),pos=0,busy=false;const saved=[];
+const stack=$('#stack');
+function cardHTML(k,cls){const q=QS[order[(pos+k)%order.length]];return `<div class="qc ${cls}"><span class="lbl save">SAVE</span><span class="lbl skip">SKIP</span><small>From ${esc(q.c)}</small><p>${esc(q.q)}</p><div class="foot"><span>${String(((pos+k)%order.length)+1).padStart(2,'0')} / ${order.length}</span><span>${k===0?'Drag me':''}</span></div></div>`}
+function renderDeck(){stack.innerHTML=cardHTML(2,'n2')+cardHTML(1,'n1')+cardHTML(0,'top');bindTop()}
+function bindTop(){const c=$('.qc.top',stack);if(!c)return;let sx=0,sy=0,dx=0,dragging=false;const ls=$('.lbl.save',c),lk=$('.lbl.skip',c);
+ c.addEventListener('pointerdown',e=>{if(busy)return;dragging=true;sx=e.clientX;sy=e.clientY;dx=0;c.classList.add('drag');c.setPointerCapture(e.pointerId);air('deck',true)});
+ c.addEventListener('pointermove',e=>{if(!dragging)return;dx=e.clientX-sx;const dy=(e.clientY-sy)*.25;c.style.transform=`translate(${dx}px,${dy}px) rotate(${dx*.06}deg)`;ls.style.opacity=clamp(dx/110,0,1);lk.style.opacity=clamp(-dx/110,0,1)});
+ const end=()=>{if(!dragging)return;dragging=false;c.classList.remove('drag');air('deck',false);if(Math.abs(dx)>100)fly(dx>0?1:-1);else{c.style.transform='';ls.style.opacity=0;lk.style.opacity=0;if(Math.abs(dx)<4)fly(1,true)}};
+ c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end)}
+function fly(dir,tapPreview){if(busy)return;if(tapPreview)return;busy=true;const c=$('.qc.top',stack);const q=QS[order[pos%order.length]];
+ c.style.transition='transform .45s cubic-bezier(.2,.7,.2,1),opacity .45s';c.style.transform=`translate(${dir*140}%,-20px) rotate(${dir*24}deg)`;c.style.opacity=0;$(dir>0?'.lbl.save':'.lbl.skip',c).style.opacity=1;
+ air('deck',true);setTimeout(()=>air('deck',false),700);
+ if(dir>0&&!saved.includes(q))saved.push(q),drawEp();
+ setTimeout(()=>{pos++;if(pos>=order.length){order=shuffle(order);pos=0}busy=false;renderDeck()},reduce?0:380)}
+function drawEp(){const ol=$('#epList');ol.innerHTML=saved.map((q,i)=>`<li><span>${esc(q.q)}</span><button aria-label="Remove question" data-i="${i}">×</button></li>`).join('');$('#epEmpty').hidden=saved.length>0;$('#epCount').textContent=saved.length+(saved.length===1?' question':' questions');$('#epMin').textContent='about '+(saved.length*4)+' min'}
+$('#epList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;saved.splice(+b.dataset.i,1);drawEp()});
+$('#dkSave').addEventListener('click',()=>fly(1));$('#dkSkip').addEventListener('click',()=>fly(-1));
+$('#dkShuffle').addEventListener('click',()=>{if(busy)return;order=shuffle(order);pos=0;stack.animate?stack.animate([{transform:'rotate(0)'},{transform:'rotate(-4deg)'},{transform:'rotate(4deg)'},{transform:'rotate(0)'}],{duration:reduce?0:500}):0;renderDeck()});
+stack.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();fly(1)}if(e.key==='ArrowLeft'){e.preventDefault();fly(-1)}});
+$('#epCopy').addEventListener('click',async()=>{const st=$('#epStatus');if(!saved.length){st.textContent='Save a question first.';return}const txt=saved.map((q,i)=>`${i+1}. ${q.q}`).join('\n');try{await navigator.clipboard.writeText(txt);st.textContent='Copied '+saved.length+' questions.'}catch(err){st.textContent='Copy is blocked here.'}});
+$('#epClear').addEventListener('click',()=>{saved.length=0;drawEp();$('#epStatus').textContent=''});
+renderDeck();drawEp();
+
+/* ---------- modal ---------- */
+const modal=$('#modal'),mBox=$('#mBox');let lastFocus=null,lbIdx=-1;
+function openModal(html,isLb){lastFocus=document.activeElement;mBox.innerHTML=html;modal.classList.add('open');document.body.style.overflow='hidden';$('#lbPrev').hidden=$('#lbNext').hidden=!isLb;$('#mX').focus()}
+function closeModal(){modal.classList.remove('open');$$('video',mBox).forEach(v=>v.pause());mBox.innerHTML='';document.body.style.overflow='';lbIdx=-1;lastFocus&&lastFocus.focus()}
+$('#mX').addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;if(e.key==='Escape')closeModal();if(lbIdx>=0&&e.key==='ArrowRight')stepLb(1);if(lbIdx>=0&&e.key==='ArrowLeft')stepLb(-1);if(e.key==='Tab'){const f=$$('button,a,[tabindex="0"],video',modal).filter(x=>!x.hidden&&x.offsetParent!==null);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){z.focus();e.preventDefault()}else if(!e.shiftKey&&document.activeElement===z){a.focus();e.preventDefault()}}});
+function openEp(){const c=C[ci];let t=0;openModal(`<div class="epm"><p class="kicker">${c.k} · ${c.t} · pilot episode run sheet</p><h3>${c.ep.t}</h3><p class="lede">${c.ep.log}</p><div class="rs">${c.seg.map(s=>{const r=`<div><b>${String(t).padStart(2,'0')}:00</b><span><strong>${s[0]}</strong> · ${s[1]} min</span></div>`;t+=s[1];return r}).join('')}<div><b>${t}:00</b><span><strong>Close</strong> · listener question for next week, credits</span></div></div><h4 style="color:var(--red2);font-size:13px;margin:24px 0 6px">Questions on the card</h4><ol class="qs" style="padding:0">${c.q.map(x=>`<li>${x}</li>`).join('')}</ol><h4 style="color:var(--red2);font-size:13px;margin:20px 0 6px">Before recording</h4><p style="margin:0;color:#d9d4cf">${c.research}</p><p class="note">Proposed pilot. Not recorded or published.</p></div>`,false)}
+
+/* ---------- journey ---------- */
+const J=[
+ {w:'Aug 2026 – present',t:'Founder & Creative Content Lead',o:'Sazeri Studio, Pune',lead:1,b:['Conceived and built the brand from scratch: name, positioning, identity','Scripted and produced the serialised reel series Sazeri Diaries','Owns brand storytelling and Instagram communication'],l:'Where research, story and execution meet in one person.'},
+ {w:'Nov 2025 – May 2026',t:'Data Scientist Intern',o:'SkyBrisk · Remote',b:['Explored real-world datasets to find the issues and trends worth reporting','Presented findings to stakeholders as decision-ready summaries'],l:'Finding the signal, then explaining it plainly.'},
+ {w:'Jul 2025 – Sep 2025',t:'AI/ML Analyst (Contract)',o:'Codec Technologies India',b:['Evaluated AI model outputs and reported performance to cross-functional stakeholders'],l:'Judging quality, and saying so clearly.'},
+ {w:'Aug 2022 – Jul 2025',t:'Data Analyst',o:'Softra System Pvt. Ltd., Pune',lead:1,b:['Shipped 15+ Power BI and Tableau dashboards adopted across teams','Cut reporting cycle time by 30% by redesigning the pipelines behind recurring reports','Cut data-processing time by 15% through query and workflow improvements'],l:'Data storytelling: turning patterns into something people act on.'},
+ {w:'Feb 2021 – Jun 2022',t:'Business Analyst',o:'Spytik Pvt. Ltd., Pune',lead:1,b:['Gathered and documented business requirements','Aligned cross-functional teams on specifications','Reduced executive reporting prep time by 25% with KPI dashboards and automation'],l:'Understanding the real problem before proposing an answer.'}];
+const track=$('#track');
+track.innerHTML=J.map(j=>`<article class="jc${j.lead?' lead':''}"><span class="when">${j.w}</span><h3>${j.t}</h3><span class="org">${j.o}</span><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul><p class="link"><b>What it gave a content lead:</b> ${j.l}</p></article>`).join('');
+const jMove=d=>{const w=track.querySelector('.jc').getBoundingClientRect().width+16;track.scrollBy({left:d*w,behavior:reduce?'auto':'smooth'})};
+$('#jPrev').addEventListener('click',()=>jMove(-1));$('#jNext').addEventListener('click',()=>jMove(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){jMove(1);e.preventDefault()}if(e.key==='ArrowLeft'){jMove(-1);e.preventDefault()}});
+
+/* ---------- process ---------- */
+const LV={d:['Demonstrated','lvl-d'],t:['Transferable','lvl-t']};
+const P=[
+ ['Ideation','I start from a question or a feeling worth exploring, and push it until it has a clear promise.','d','Sazeri Studio\'s concept and promise; the Sazeri Diaries series; the three concepts in the Podcast Lab.'],
+ ['Research','I gather sources, talk to people and look at the evidence before deciding what the story is.','d','Requirements and data analysis at Spytik and Softra; audience and market exploration for Sazeri.'],
+ ['Content strategy','I decide who it\'s for, what it should do and how pieces connect over time.','d','Sazeri\'s positioning and its serialised, bilingual content approach.'],
+ ['Story development','I find the shape: the hook, the turn, the open loop that brings people back.','d','Episode scripts for Sazeri Diaries, written with open loops between episodes.'],
+ ['Team coordination','I align people around a shared brief and keep decisions documented.','t','Aligned cross-functional teams on specifications at Spytik; collaborated with stakeholders at Softra. I haven\'t yet led a creative team.'],
+ ['Production','I get it made, with whatever tools the budget allows.','d','Produced Sazeri reels myself using AI video tools.'],
+ ['Distribution','I publish where the audience already is, in the language they use.','d','Brand communication on Instagram as @sazeristudio.'],
+ ['Performance review','I decide what to measure before launch and read the numbers honestly after.','t','Built 15+ KPI dashboards and recurring performance reporting as an analyst.']];
+let pi=0;
+$('#pipe').innerHTML=P.map((p,i)=>`<button aria-pressed="${i===0}" data-i="${i}"><small>${i+1}</small>${p[0]}</button>`).join('');
+function drawP(){const p=P[pi],l=LV[p[2]];$('#pOut').innerHTML=`<div class="p-card"><span class="tag ${l[1]}">${l[0]}</span><h3>${p[0]}</h3><p>${p[1]}</p><div class="ev"><b>WHERE I'VE DONE IT</b>${p[3]}</div></div>`;$$('#pipe button').forEach((b,i)=>b.setAttribute('aria-pressed',i===pi))}
+$('#pipe').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pi=+b.dataset.i;drawP();if(innerWidth<860)$('#pOut').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'})});
+drawP();
+
+/* ---------- languages ---------- */
+const L=[
+ {n:'Marathi',big:'मराठी',d:1,line:'प्रत्येक कथेला तिचा आवाज मिळायला हवा.',tr:'Every story deserves its own voice.',use:'My first language, and the language of the audience Amuk Tamuk speaks to. It lets a guest relax into the way they actually think and talk.'},
+ {n:'Hindi',big:'हिंदी',d:1,line:'हर कहानी को उसकी अपनी आवाज़ मिलनी चाहिए.',tr:'Every story deserves its own voice.',use:'Opens conversations with guests and listeners across India, and makes mixed-language episodes feel natural.'},
+ {n:'English',big:'English',d:0,line:'Every story deserves its own voice.',tr:'',use:'The language of my corporate work, research and documentation, and a bridge to wider and diaspora audiences.'}];
+let li=0;
+$('#ltabs').innerHTML=L.map((l,i)=>`<button role="tab" id="lt${i}" aria-selected="${i===0}" tabindex="${i?-1:0}" data-i="${i}">${l.n} · Fluent</button>`).join('');
+function drawL(){const l=L[li];$('#lOut').setAttribute('aria-labelledby','lt'+li);$('#lOut').innerHTML=`<div class="lpanel"><p class="big${l.d?' deva':''}">${l.big}</p><p class="line${l.d?' deva':''}">${l.line}</p><small>${l.d?'“'+l.tr+'” · ':''}Written for this page. No audio recording.</small><p class="use">${l.use}</p></div>`;$$('#ltabs button').forEach((b,i)=>{b.setAttribute('aria-selected',i===li);b.tabIndex=i===li?0:-1})}
+const lt=$$('#ltabs button');
+lt.forEach((b,i)=>{b.addEventListener('click',()=>{li=i;drawL()});b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){li=(i+1)%3;drawL();lt[li].focus()}if(e.key==='ArrowLeft'){li=(i+2)%3;drawL();lt[li].focus()}})});
+drawL();
+
+/* ---------- contact ---------- */
+const MAIL='manasirawas26@gmail.com',PH=['+91','98607','92769'];
+$('#copyMail').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(MAIL);b.setAttribute('aria-label','Copied');b.style.borderColor='var(--red)';setTimeout(()=>{b.setAttribute('aria-label','Copy email address');b.style.borderColor=''},1800)}catch(err){$('#mStatus').textContent='Copy is blocked here. The address is '+MAIL+'.'}});
+$('#phoneBtn').addEventListener('click',async()=>{const b=$('#phoneBtn');if(b.dataset.on){try{await navigator.clipboard.writeText(PH.join(' '));b.textContent='Copied'}catch(err){b.textContent='Copy blocked'}setTimeout(()=>{b.textContent='Copy'},1600);return}$('#phoneTxt').innerHTML=`<a href="tel:${PH.join('')}">${PH.join(' ')}</a> · <a href="https://wa.me/${PH.join('').slice(1)}" target="_blank" rel="noopener">WhatsApp</a>`;b.dataset.on=1;b.textContent='Copy'});
+$('#msgForm').addEventListener('submit',e=>{e.preventDefault();const n=$('#mName').value.trim(),t=$('#mText').value.trim(),s=$('#mStatus');
+ if(!n||!t){s.style.color='var(--red2)';s.textContent='Please add your name and a short message.';return}
+ s.style.color='';s.textContent='Your email app should open with this message ready to send. If it doesn\'t, write to '+MAIL+'.';location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Let\'s talk about stories — '+n)}&body=${encodeURIComponent(t+'\n\n— '+n)}`});
+fetch('assets/Manasi_Rawas_Resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok)throw 0}).catch(()=>{const a=$('#cvLink');a.href='mailto:'+MAIL+'?subject=Resume%20request';a.removeAttribute('target');a.querySelector('span').innerHTML='<small>RESUME</small>Request my resume by email';$$('.cvl').forEach(x=>{x.href='mailto:'+MAIL+'?subject=Resume%20request';x.removeAttribute('target');x.textContent='Request resume'})});
+
+/* ---------- 90-day plan ---------- */
+const SHOWS=[
+ {n:'The Amuk Tamuk Show',h:'Shardul Kadam & Omkar Jadhav',f:'Long conversations with experts on health, parenting and everyday life.',x:'A recurring clip series built on each episode\'s single most useful answer, plus listener questions taken to the next expert.'},
+ {n:'Khuspus',h:'Omkar Jadhav',f:'Uncomfortable topics, with lived experience and expert voices.',x:'A careful-topics checklist (expert review, support information) and an anonymous question box that feeds future episodes.'},
+ {n:'Nava Vyapar',h:'Shardul Kadam',f:'Business, branding and Marathi entrepreneurs.',x:'Founder-lesson clips cut for Instagram and LinkedIn, and a listener-founder segment.'},
+ {n:'Dhan Daulat',h:'Personal finance',f:'Guidance for listeners on their financial journey.',x:'A short "one money question" series that brings first-time listeners to the full episodes.'}];
+$('#shows').innerHTML=SHOWS.map(x=>`<button class="show" aria-label="${esc(x.n)}: ${esc(x.f)} What I'd explore: ${esc(x.x)}"><span class="si"><span class="sf front"><small>${esc(x.h)}</small><b>${esc(x.n)}</b><p>${esc(x.f)}</p><span class="h2x">What I'd explore →</span></span><span class="sf back"><small>What I'd explore</small><p style="font-size:15px">${esc(x.x)}</p></span></span></button>`).join('');
+$$('#shows .show').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('on')));
+const PHASES=[
+ {d:'Days 1–30',t:'Listen and audit',items:['Listen through every show\'s catalogue and tag episodes by topic, format, guest type and length.','Sit in on recordings and edits to learn the current workflow before changing anything.','Review the channel data with the founders: what holds attention, what doesn\'t.','Talk to a handful of regular listeners about why they come back.'],out:'A one-page content audit and three clear priorities.'},
+ {d:'Days 31–60',t:'Build the system',items:['Set up one shared editorial calendar across all shows.','Introduce a one-page research brief and a guest question card.','Agree a quality checklist: facts, titles, thumbnails and clip selection.','Fix a clip and community plan for every long episode.'],out:'A working calendar, templates and a weekly rhythm the whole team uses.'},
+ {d:'Days 61–90',t:'Ship and learn',items:['Run the new rhythm across every show, every week.','Pilot one new format or segment chosen from the audit.','Start the monthly review: keep, change or stop.','Build the guest and topic pipeline for the next quarter.'],out:'Next quarter\'s plan, backed by what the first 90 days taught us.'}];
+let phi=0;
+$('#phaseNav').insertAdjacentHTML('afterbegin',PHASES.map((x,i)=>`<button role="tab" id="ph${i}" aria-selected="${i===0}" tabindex="${i?-1:0}" data-i="${i}">${x.d}<b>${x.t}</b></button>`).join(''));
+function drawPh(){const x=PHASES[phi];$('#phaseBar').style.transform=`translateX(${phi*100}%)`;$$('#phaseNav button').forEach((b,i)=>{b.setAttribute('aria-selected',i===phi);b.tabIndex=i===phi?0:-1});$('#phaseOut').setAttribute('aria-labelledby','ph'+phi);$('#phaseOut').innerHTML=`<div class="phase"><ol>${x.items.map(t=>`<li><span>${t}</span></li>`).join('')}</ol><div class="deliv"><small>DELIVERABLE BY DAY ${(phi+1)*30}</small><p>${x.out}</p></div></div>`}
+const phb=$$('#phaseNav button');
+phb.forEach((b,i)=>{b.addEventListener('click',()=>{phi=i;drawPh()});b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){phi=(i+1)%3;drawPh();phb[phi].focus()}if(e.key==='ArrowLeft'){phi=(i+2)%3;drawPh();phb[phi].focus()}})});
+drawPh();
+const CAL=[
+ [{k:'long',s:'The Amuk Tamuk Show',t:'New-year health resets that actually last',w:'A nutritionist on habits that survive past January. Timely, practical and easy to clip.'},{k:'clip',s:'Clips',t:'The habit to start, the myth to drop',w:'Two or three 45-second answers, each ending with a pointer to the full episode.'},{k:'comm',s:'Community',t:'Which health question should we ask next?',w:'Listeners pick the next expert topic, so the audience shapes the calendar.'}],
+ [{k:'long',s:'Khuspus',t:'Loneliness after moving to a new city',w:'A lived story and a psychologist, handled with care and with support information in the description.'},{k:'clip',s:'Clips',t:'One honest moment, one practical step',w:'Clips that respect the guest and stay useful on their own.'},{k:'comm',s:'Community',t:'Anonymous question box',w:'Collect questions people can\'t ask openly, for a future episode.'}],
+ [{k:'long',s:'Nava Vyapar',t:'The first year of a Pune small business',w:'A founder on the decisions, costs and luck of year one.'},{k:'clip',s:'Clips',t:'Three founder lessons',w:'Cut separately for Instagram and LinkedIn, where business listeners actually are.'},{k:'comm',s:'Community',t:'Your first business mistake',w:'Listener founders share theirs; the best are read on the next episode.'}],
+ [{k:'long',s:'Dhan Daulat',t:'Your first salary: a simple money plan',w:'A practical episode for young earners and the parents who send them the link.'},{k:'clip',s:'Clips',t:'One money question',w:'A short series that brings first-time listeners to the full show.'},{k:'comm',s:'Review',t:'Monthly numbers review',w:'What worked across all four shows, and what changes next month.'}]];
+const KN={long:'Long episodes',clip:'Clips',comm:'Community'};
+$('#calF').innerHTML=`<button aria-pressed="true" data-k="all">All</button>`+Object.entries(KN).map(([k,v])=>`<button aria-pressed="false" data-k="${k}">${v}</button>`).join('');
+$('#cal').innerHTML=CAL.map((w,wi)=>`<div class="wk"><span>WEEK ${wi+1}</span>${w.map((c,ci2)=>`<button class="ci ${c.k}" data-w="${wi}" data-c="${ci2}"><small>${esc(c.s)}</small>${esc(c.t)}</button>`).join('')}</div>`).join('');
+$('#calF').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;$$('#calF button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('#cal .ci').forEach(c=>c.classList.toggle('dim',k!=='all'&&!c.classList.contains(k)))});
+$('#cal').addEventListener('click',e=>{const b=e.target.closest('.ci');if(!b)return;const c=CAL[+b.dataset.w][+b.dataset.c];$$('#cal .ci').forEach(x=>x.classList.toggle('sel',x===b));$('#calOut').innerHTML=`<h4>${esc(c.t)}</h4><p><b>${esc(c.s)} · week ${+b.dataset.w+1}.</b> ${esc(c.w)}</p>`});
+
+/* at a glance count-up */
+const cuo=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cuo.unobserve(e.target);const el=e.target,n=+el.dataset.n;if(reduce)return;let t0=null;const step=t=>{t0??=t;const p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}),{threshold:.6});
+$$('.gl [data-n]').forEach(el=>cuo.observe(el));
+
+/* ---------- skills with proof ---------- */
+const SKG=[
+ ['Content & editorial',[['Content strategy','Sazeri Studio\'s positioning and serialised content plan, and the 90-day plan on this page.'],['Editorial planning','The sample month and weekly desk rhythm in the 90-day plan.',1],['Storytelling','Sazeri Diaries: eight episodes written with open loops between them.'],['Script development','20-second reels scripted as two paired 10-second AI video prompts.'],['Podcast concepts','Three full show concepts with structures, guests and run sheets.',1],['Interview preparation','Question cards and research approaches for every concept.',1]]],
+ ['Research & insight',[['Audience research','Audience and market exploration for Sazeri, and the Research Room study plan.'],['Data storytelling','15+ Power BI and Tableau dashboards adopted across teams at Softra.'],['Trend analysis','Finding patterns in business data and turning them into recommendations at Softra and SkyBrisk.'],['KPI reporting','Cut executive reporting prep time by 25% at Spytik.']]],
+ ['Brand & digital',[['Brand building','Built Sazeri Studio from scratch: name, positioning, identity.'],['Bilingual voice','Sazeri\'s English–Marathi brand language: <span class="deva">साज हा तुझा.</span>'],['Short-form video','Sazeri reels produced with AI video tools.'],['Social media','Brand communication on Instagram as @sazeristudio.']]],
+ ['Leadership & coordination',[['Stakeholder management','Gathered requirements and aligned business stakeholders at Spytik.'],['Cross-functional work','Worked with teams across functions at Softra and Codec.'],['Independent ownership','Took Sazeri from idea to launch without a team.'],['Process design','Redesigned reporting workflows to cut cycle time by 30% at Softra.']]]];
+$('#skG').innerHTML=SKG.map(([g,items],gi)=>`<div class="sk-col"><h3>${g}</h3><div>${items.map((it,ii)=>`<button class="sk${it[2]?' p':''}" aria-pressed="false" data-g="${gi}" data-i="${ii}">${esc(it[0])}</button>`).join('')}</div></div>`).join('');
+$('#skG').addEventListener('click',e=>{const b=e.target.closest('.sk');if(!b)return;const it=SKG[+b.dataset.g][1][+b.dataset.i];$$('#skG .sk').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#proof').innerHTML=`<small>${esc(it[0]).toUpperCase()}${it[2]?' · SHOWN THROUGH A PROPOSAL':''}</small><p>${it[1]}</p>`});
+
+/* ---------- living background ---------- */
+const cv=$('#bgc'),g2=cv.getContext('2d');let W=0,H=0,bmx=.6,bmy=.45,tmx=.6,tmy=.45,vel=0,lastSY=scrollY,T=0,run=true;
+const small=innerWidth<700;
+function bgSize(){const d=Math.min(devicePixelRatio||1,1.25);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g2.setTransform(d,0,0,d,0,0)}
+bgSize();addEventListener('resize',bgSize);
+addEventListener('pointermove',e=>{tmx=e.clientX/W;tmy=e.clientY/H},{passive:true});
+addEventListener('scroll',()=>{vel+=Math.abs(scrollY-lastSY)*.02;lastSY=scrollY},{passive:true});
+const BL=[{c:'215,16,43',r:.55,sx:.13,sy:.17,px:0,py:1,a:.2},{c:'110,10,23',r:.65,sx:.09,sy:.11,px:2,py:4,a:.32},{c:'201,168,124',r:.4,sx:.07,sy:.15,px:4,py:2,a:.06}];
+const DU=Array.from({length:small?30:80},()=>({x:Math.random(),y:Math.random(),s:Math.random()*1.5+.4,v:Math.random()*.0003+.00008,a:Math.random()*.45+.15}));
+function bgFrame(){T+=1/60;bmx+=(tmx-bmx)*.04;bmy+=(tmy-bmy)*.04;vel*=.93;const v=Math.min(vel,6);
+ g2.clearRect(0,0,W,H);g2.globalCompositeOperation='lighter';
+ for(const b of BL){const x=W*(.5+.34*Math.sin(T*b.sx+b.px))*.65+W*bmx*.35,y=H*(.5+.34*Math.cos(T*b.sy+b.py))*.65+H*bmy*.35,R=Math.max(W,H)*b.r,gr=g2.createRadialGradient(x,y,0,x,y,R);gr.addColorStop(0,`rgba(${b.c},${b.a})`);gr.addColorStop(1,`rgba(${b.c},0)`);g2.fillStyle=gr;g2.fillRect(0,0,W,H)}
+ g2.globalCompositeOperation='source-over';
+ const lines=small?4:6,base=H*.66;
+ for(let k=0;k<lines;k++){g2.beginPath();const amp=(14+k*5)*(1+v*.4),f=.0035+k*.0011,ph=T*(.55+k*.13)+scrollY*.004+k*1.3,br=Math.sin(T*.7+k*.9)*.5+.75;
+  for(let x=0;x<=W+10;x+=10){const d=x/W-bmx,env=Math.exp(-d*d*7)*1.8+.22,y=base+(k-lines/2)*13+Math.sin(x*f+ph)*amp*env*br;x?g2.lineTo(x,y):g2.moveTo(x,y)}
+  const hot=k===Math.floor(lines/2),gl=k===lines-1;g2.strokeStyle=hot?'rgba(255,51,71,.6)':gl?'rgba(201,168,124,.35)':`rgba(247,245,242,${.05+k*.02})`;g2.lineWidth=hot?1.5:1;g2.stroke()}
+ for(const p of DU){p.y-=p.v*(1+v*1.5);p.x+=Math.sin(T*.8+p.y*12)*.00025;if(p.y<-.02){p.y=1.02;p.x=Math.random()}
+  const px2=p.x*W,py2=p.y*H,n=Math.max(0,1-Math.hypot(px2-bmx*W,py2-bmy*H)/240);g2.fillStyle=`rgba(232,214,186,${Math.min(1,p.a*(.4+n*1.6))})`;g2.beginPath();g2.arc(px2,py2,p.s+n*1.6,0,6.2832);g2.fill()}}
+document.addEventListener('visibilitychange',()=>{run=!document.hidden});
+
+/* ---------- red ink cursor ---------- */
+const ink=$('#ink'),ic=ink.getContext('2d');let IW=0,IH=0;
+function inkSize(){const d=Math.min(devicePixelRatio||1,2);IW=innerWidth;IH=innerHeight;ink.width=IW*d;ink.height=IH*d;ic.setTransform(d,0,0,d,0,0)}
+inkSize();addEventListener('resize',inkSize);
+const trail=[],drops=[];let ix=-100,iy=-100,hx=-100,hy=-100,overUI=false,inkOn=false;
+if(fine&&!reduce){document.documentElement.classList.add('inked');inkOn=true;
+ addEventListener('pointermove',e=>{ix=e.clientX;iy=e.clientY;if(hx<0){hx=ix;hy=iy}},{passive:true});
+ document.addEventListener('pointerover',e=>{overUI=!!e.target.closest('a,button,.track,summary,video,[role=button],.gi,.qc,input,textarea,label')});
+ document.addEventListener('pointerleave',()=>{ix=iy=hx=hy=-100;trail.length=0})}
+if(!reduce)addEventListener('pointerdown',e=>{drops.push({x:e.clientX,y:e.clientY,t:0})},{passive:true});
+function inkFrame(){ic.clearRect(0,0,IW,IH);
+ if(inkOn&&hx>-50){hx+=(ix-hx)*.35;hy+=(iy-hy)*.35;trail.push({x:hx,y:hy});if(trail.length>14)trail.shift();
+  for(let i=1;i<trail.length;i++){const a=trail[i-1],b=trail[i],k=i/trail.length;ic.strokeStyle=`rgba(215,16,43,${k*.85})`;ic.lineWidth=k*6;ic.lineCap='round';ic.beginPath();ic.moveTo(a.x,a.y);ic.lineTo(b.x,b.y);ic.stroke()}
+  ic.fillStyle='#FF3347';ic.beginPath();ic.arc(ix,iy,overUI?7:5,0,6.2832);ic.fill();
+  if(overUI){ic.strokeStyle='rgba(255,51,71,.8)';ic.lineWidth=1.2;ic.beginPath();ic.arc(ix,iy,22,0,6.2832);ic.stroke()}}
+ for(let i=drops.length-1;i>=0;i--){const d=drops[i];d.t+=1/40;const r=8+d.t*60,al=Math.max(0,.7-d.t*.7);ic.strokeStyle=`rgba(215,16,43,${al})`;ic.lineWidth=2;ic.beginPath();ic.arc(d.x,d.y,r,0,6.2832);ic.stroke();ic.fillStyle=`rgba(215,16,43,${al*.25})`;ic.fill();if(al<=0)drops.splice(i,1)}}
+
+/* single animation loop */
+function loop(){if(run){bgFrame();inkFrame()}requestAnimationFrame(loop)}
+if(reduce)bgFrame();else loop();
+addEventListener('resize',()=>{if(reduce)bgFrame()});
+
+/* ---------- outline words, watermarks, reactive photos (scroll) ---------- */
+const BW=$$('section[data-word]').map(sec=>{const w=document.createElement('span');w.className='bgword';w.setAttribute('aria-hidden','true');w.textContent=sec.dataset.word;sec.prepend(w);return[sec,w]});
+const PW=$$('.paper').map(sec=>[sec,$('.pwm',sec)]);
+const RE=$$('.react');
+function scrollFx(){const vh=innerHeight;
+ for(const[sec,w] of BW){const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>vh)continue;const p=(vh-r.top)/(vh+r.height);w.style.transform=`translateX(${(8-p*30).toFixed(2)}vw)`}
+ for(const[sec,wm] of PW){const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>vh)continue;const p=(vh-r.top)/(vh+r.height);wm.style.transform=`translateY(${(p*-14).toFixed(2)}vw)`}
+ for(const el of RE){if(el.classList.contains('hide'))continue;const r=el.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)continue;const p=clamp((vh-r.top)/(vh*.75),0,1),img=el.querySelector('img');if(img)img.style.transform=`perspective(1000px) rotateX(${((1-p)*22).toFixed(2)}deg) scale(${(1+(1-p)*.18).toFixed(3)})`}}
+if(!reduce){addEventListener('scroll',scrollFx,{passive:true});addEventListener('resize',scrollFx);scrollFx()}
+document.addEventListener('pointermove',e=>{const el=e.target.closest&&e.target.closest('.react');if(!el)return;const r=el.getBoundingClientRect();el.style.setProperty('--lx',(e.clientX-r.left)+'px');el.style.setProperty('--ly',(e.clientY-r.top)+'px')},{passive:true});
+
+/* ---------- paper sections follow cursor ---------- */
+$$('.paper').forEach(sec=>{const fx=$('.pfx',sec),pb=$('.pb',sec);sec.addEventListener('pointermove',e=>{const r=sec.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;fx.style.setProperty('--px',x+'px');fx.style.setProperty('--py',y+'px');if(!reduce){pb.style.left=(x/r.width*100)+'%';pb.style.top=(y/r.height*100)+'%'}})});
+
+/* ---------- hero parallax, magnetic buttons, gallery tilt ---------- */
+const hero=$('#hero'),hMain=$('#hero .collage .main'),hFlip=$('#flipCard');
+if(fine&&!reduce){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hero.style.setProperty('--x',(e.clientX-r.left)+'px');hero.style.setProperty('--y',(e.clientY-r.top)+'px');hMain.style.transform=`perspective(1200px) rotateY(${x*7}deg) rotateX(${-y*7}deg)`;hFlip.style.transform=`translate(${-x*30}px,${-y*30}px)`});hero.addEventListener('pointerleave',()=>{hMain.style.transform='';hFlip.style.transform=''})
+ $$('.mag,.enter,.dk-ctrl .btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener('pointerleave',()=>{b.style.transform=''})})}
+}
+</script>
+</body>
+</html>
